@@ -434,8 +434,24 @@
       "summarized_at": "2026-11-13T10:35:33.196868+00:00"
     },
     "67672a694e389b29af5588bf1be29a978063408e3c6a0262fcadf6da500500d7": {
-      "error": "原文访问失败",
-      "retry_after": "2026-11-16T08:58:43Z"
+      "title_zh": "Amplitude如何借助OpenAI在1-2天内完成产品改进",
+      "summary": [
+        "Amplitude推出了由OpenAI模型（如GPT-6.1 Sol、GPT-6 Luna等）驱动的主动产品代理Wave，用于发现产品改进机会并协调编码代理进行交付。",
+        "Wave能够将产品改进的周期从大约一个月缩短至1-2天，并在Amplitude自己的主页测试中使卡片驱动的发送量提升了160%。",
+        "Amplitude根据不同任务的需求合理分配不同规模的模型，以平衡质量、延迟和推理成本。"
+      ],
+      "company": [
+        "Amplitude",
+        "OpenAI"
+      ],
+      "topics": [
+        "产品代理",
+        "软件开发自动化",
+        "AI模型评估",
+        "产品改进"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-11-28T22:57:35Z"
     },
     "c7a410ad3b8628097c7278673e6a34ddff7e2c0f2dee6f72d49256797258779d": {
       "title_zh": "推出 Gemini 4 Hydrogen",
@@ -944,8 +960,24 @@
       "summarized_at": "2026-11-13T23:28:11Z"
     },
     "a99dfdd20d85acbbb850aa77912a8df97b492b8fb6a1e7bebe1dab199cebab4f": {
-      "error": "原文访问失败",
-      "retry_after": "2026-11-16T08:58:43Z"
+      "title_zh": "Shield利用OpenAI技术帮助技术人员移交传统门户工作",
+      "summary": [
+        "Shield在其Forge平台中集成GPT-6 Astra，利用计算机使用（computer-use）代理导航没有API的传统门户网站。",
+        "借助GPT-6 Astra，IT服务提供商的技术人员可以将日常受支持的浏览器任务交由AI代理处理，从而专注于需要人类判断的问题。",
+        "相比传统模型，GPT-6 Astra在速度、执行效率和减少超时方面表现显著提升。"
+      ],
+      "company": [
+        "Shield",
+        "OpenAI"
+      ],
+      "topics": [
+        "AI代理",
+        "计算机使用",
+        "IT服务自动化",
+        "传统门户导航"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-11-28T22:57:35Z"
     },
     "0f0020abcf733229d29f4d40e095eae692bb4a4c21852ac4cbeb6daf98f1617e": {
       "error": "原文访问失败",
@@ -2149,19 +2181,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:15Z"
+      "retry_after": "2026-11-28T23:57:30Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:17Z"
+      "retry_after": "2026-11-28T23:57:32Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:17Z"
+      "retry_after": "2026-11-28T23:57:32Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:17Z"
+      "retry_after": "2026-11-28T23:57:32Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2322,7 +2354,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:17Z"
+      "retry_after": "2026-11-28T23:57:31Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2486,7 +2518,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-11-28T18:42:15Z"
+      "retry_after": "2026-11-28T23:57:30Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -2843,6 +2875,29 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-11-28T01:28:28Z"
+    },
+    "9fe6d2ae73e55f52b8078f1806f466588569fb6faa3605540c1891f86e100648": {
+      "title_zh": "我们的第一阶段嵌入式评估",
+      "summary": [
+        "OpenAI与Apollo Research、METR、Transluce和Goodfire四家独立评估机构签署协议，开启第一阶段嵌入式评估。",
+        "评估内容重点关注模型在训练和内部使用过程中的对齐与安全保障，旨在通过独立专家的深度访问揭示潜在风险。",
+        "OpenAI的安全与安全委员会（SSC）将全程拥有监督权和查阅未删节报告的权限。"
+      ],
+      "company": [
+        "OpenAI",
+        "Apollo Research",
+        "METR",
+        "Transluce",
+        "Goodfire"
+      ],
+      "topics": [
+        "AI安全",
+        "嵌入式评估",
+        "模型对齐",
+        "第三方评估"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-11-28T22:57:35Z"
     }
   },
   "quota": {
@@ -2860,10 +2915,10 @@
     "2026-11-25": 3,
     "2026-11-26": 2,
     "2026-11-27": 3,
-    "2026-11-28": 3
+    "2026-11-28": 4
   },
   "last_run": {
-    "time": "2026-11-28T17:42:20Z",
+    "time": "2026-11-28T22:57:35Z",
     "attempted": 3,
     "succeeded": 3
   }
