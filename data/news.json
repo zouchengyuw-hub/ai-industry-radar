@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:54:52Z",
+  "updated_at": "2026-11-28T18:35:18Z",
   "sources": {
     "nvidia": {
       "ok": true,
@@ -62,19 +62,19 @@
       "count": 20
     },
     "industry": {
-      "ok": true,
-      "error": null,
-      "count": 100
+      "ok": false,
+      "error": "HTTPError",
+      "count": 0
     },
     "news-en": {
-      "ok": true,
-      "error": null,
-      "count": 100
+      "ok": false,
+      "error": "HTTPError",
+      "count": 0
     },
     "news-cn": {
-      "ok": true,
-      "error": null,
-      "count": 100
+      "ok": false,
+      "error": "HTTPError",
+      "count": 0
     },
     "arxiv-ai": {
       "ok": true,
@@ -98,6 +98,226 @@
     }
   },
   "items": [
+    {
+      "id": "c4b167f7f806b55c9bd1c6063252639fd62485f18328c955db6b64e8b4ed37b8",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "priority": 1,
+      "published": "2026-11-28T17:46:47Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "86dc88a31c8f86eeefb956f0824e6a02146502a3826cd346f0c01e3f7890b022",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "priority": 1,
+      "published": "2026-11-28T14:00:00Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "2f41a542f4ef615008c1a852ce7d9bce9c514d1b635c6a97adf1719298ca4247",
+      "title": "AI agents are coming for big business",
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T18:11:35Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "0911cae9dbb8d9b0448d44e7d5ce0ad024215e4d56cef581dad82f24bdd9b63c",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T17:53:02Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T17:46:08Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "50b2245706aee2fdded0aed091d24a2305c7523ed3189f1a5b2d85225f3b3808",
+      "title": "Quail: A fast engine for AI functions in SQL",
+      "url": "https://fsdatalab.github.io/quail/docs",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T17:28:30Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "be9d090b89232effb34be1c02ff27439bdd2c07bc91e1e6295895f2b2a31abda",
+      "title": "Signs of AI Writing, Backed by Data",
+      "url": "https://www.pangram.com/signs-of-ai-writing",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T17:19:59Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "2a4cf26e0061e0452188372a2f44728ba2bda7ba8e6dbf5891145506c183dd70",
+      "title": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
+      "url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T17:05:57Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "2ab7fe4ec84c6e10e246cffc8a906319778afcd149aee11bf9b8b4e75578f7b7",
+      "title": "AI chatbots often notice when teens need help but don't always act on it",
+      "url": "https://www.vals.ai/blogs/teen-chatbot-reasoning-traces",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T16:54:48Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "1238713f440f690e9acc85ff0a3acd98d0cc74c6cae587c227fbd65953516a7d",
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T16:34:36Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "5d72b0839774290455d1ba29bf593112c832bee0ace646c395818e3ec8763d3c",
+      "title": "Ask HN: How can humans prove to AI that we are conscious?",
+      "url": "https://news.ycombinator.com/item?id=50679123",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T16:19:53Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T16:09:11Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "1f0c6bbc1eb4ff8eb60d8268220446d4c060e50e2485964568c48f42315da30f",
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T15:48:05Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "3b62edaae46dbd8ceef78cd037df069b4e815f238de5a657d3f812c4bf4da37e",
+      "title": "AI Code Review and the Age of Autonomy with James Governor",
+      "url": "https://vpetersson.com/podcast/s03e07/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T15:36:35Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "719a48bbb4ffd08d56e86c75054c4d270d348bc7ba0b2a72129c1b3fff9bc680",
+      "title": "I Build Engines Before I Build AI Agents",
+      "url": "https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T15:05:51Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "fb830ff3986f5f9e00488a96246258a976da0d3e1c9e5bf0ebb432565ffeae7e",
+      "title": "NYAG James Announces Creation of AI Enforecment Unit",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T15:04:48Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "edf7a4f6159c11467c6e7566353b8d20a290e41399c3df0bebe5dbe8c2308d50",
+      "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+      "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:56:01Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "a9fffea005ea0fd7652a25be83e31c4fcfd93ce0868d86df8beb98c3c78167b4",
+      "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
+      "url": "https://news.ycombinator.com/item?id=50678283",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:53:41Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "3c6f61722238fe327d619e8b2134c9abb56fe7e1234263561f00c42f3cf77cb1",
+      "title": "Show HN: Free check of whether AI assistants recommend your brand",
+      "url": "https://geo.modelfold.ai/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:53:33Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "2af2a897533b41d3ea5176abbf6f5b0bc2c99b90a45ba8f46e63634145820750",
+      "title": "Russian Orthodox Church Patriarch Kirill Calls on Christians to Tame AI",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:53:00Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "9f6b58ac18e38bc5152420bb1568655e6bd0ccd3800099e4a4e968f16639d3b2",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:42:41Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
+    {
+      "id": "d9a8ada54757af878e6b29f8c2f1ba85fdf74a0a4e7401c02bbd458ce6ac90ec",
+      "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
+      "url": "https://github.com/SeanFDZ/agentbridge",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-28T14:36:57Z",
+      "first_seen": "2026-11-28T18:35:18Z"
+    },
     {
       "id": "8c558ea388688519c6526bb95b6d24b589f4fd4ff54b23500130140c1a970215",
       "title": "Vulnerability enabled attackers to comprise vast.ai hosts (20k GPUs)",
