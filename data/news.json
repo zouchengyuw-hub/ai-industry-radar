@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:57:06Z",
+  "updated_at": "2026-11-29T05:08:32Z",
   "sources": {
     "nvidia": {
       "ok": true,
@@ -98,6 +98,726 @@
     }
   },
   "items": [
+    {
+      "id": "6e1a726c4b3b580bbadba5a24998ba3ccba63b5d141c61c03a47e4b8852ff95b",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-29T04:43:45Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "5dd741771c41843fc532da169f44e7aeaca20095b3eb3297e968fa6a195b7749",
+      "title": "FLEY AI Web Version",
+      "url": "https://fleyaiweb.netlify.app/",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-29T04:40:11Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "869742003e5db53eaaf572153c0aa6486a948a36caebd91433ef3d5dcca9d90b",
+      "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+      "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-29T04:31:31Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "23731499b147e914a6b519d11a7eea7cc9bbad4dcc87c8ab98a040493003d669",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-29T04:05:39Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "bab523c7a7a5d624cb03df2e538f47079f3d95331422ca30735df751448b48ef",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "source": "Hacker News AI",
+      "source_id": "hn",
+      "priority": 2,
+      "published": "2026-11-29T02:49:46Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "0c8b26f6ff40341483fda455f0e95fa045cf0d767af61e3f8735fa650fde304c",
+      "title": "Los Angeles schools block Google's AI features, consider dropping tech giant's products - KSL",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVhxMHNOd0Z2dDlqWlZGNnMtT3IwT0lVekVSMXEzeTNva29WSzNGSWVmYTdXQ1ZhQUVQQUNySExNRFk2WGdwUm5Jby11TTBhU1kzTDh3UFdBeU5Md0dCMXdNV2N0TDJCWkNfQVRNZE9PU0ktc2RRWk9SeVFqMThtbkZWdDlJUjh1aFpOZnByVVJDT3NkbGktcTJpOEVaUUFiTnEwSmMzSHpkZV8weFpYb25aU3JyRnlZVWpyZjFB?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T01:36:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "c3981605f2deeb5447bd90b37fc0b57a524b32d3486b742ec0121a274c0d1e8e",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T02:28:05Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "d094c0e4531d815e9626e271b2efc22a7b9f82c46bce930bb838c4f52882c53d",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T05:00:11Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "a2c4ba15ec2837ca683bc1cfb91a8b478c4c83f2ea885308a508cffb55553ffe",
+      "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T00:25:31Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "1ca43fc5229c5b10479e7b6b812e2d343b61bacee8d1a401e30e68a1f00a8727",
+      "title": "Google Pauses Belgian AI Data Center Build After Wallonia Flags Lack of Permit - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZFkyOV9RaUI0Rk45S2YwdjMwcHNiZ0JFS2poa09wSHpSdDQxc1loOEQxcXE5bDl5U25Ua0xHQ2t2Z1BrVmNSdXVhVVVhanJkUno1dWgzbHFYQXRwbDdMNzgwLWs4emo0Mi1GV0UzbUNpNS1TMUE?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T02:55:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "ac0aad4ce1df0e8c1997615ac3e44fe68b17d09d9f7caf5603b3fee9343413c0",
+      "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution' - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T04:26:49Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "31d730ae8abbc8ed38042de5c140fdbc89a8365ce420710fa0e588526340a3f9",
+      "title": "Google's New Workspace AI Rules Trigger Pushback From Developers - Dawan Africa",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclVCcGRyX25yTGVZOFoxcnRhVm0tT0dNazdJRDdiai1mYklkZDM3YW5ocF9IWDNraGkxQnV5b2xEbUhBSk8tY3ZaZ3lHcGJURk1RZ0ljOEpBNG5qZFY5d1JkTVdoYU9rVlYzSVc3ODl4N1ZMTm0zcW4zOUk4Tk01ZWlIeEd5SGFnYXNxYUFqX3h6WXVNY0tadA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T04:53:38Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "9ee9b3f83bb8f9045ded9fa400a12602acf5fd6ffbca8dd4ab12d4b2f4f773f4",
+      "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T04:41:04Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "c7280a37f427373f625145e915d5e4ec803cbb1eafac84024c4335214ac113d3",
+      "title": "Education Department Cites 'GTA VI' and Google AI in Transgender Athletes Post: 'If It's Not Allowed in Vice City, It Shouldn't Be Allowed Here' - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNERmNlJmdmhNVy10QWJzSGZvSEdFMWVRT09RaEhXNms4NzZlZE5lNjZGY2R1WXhnMWtpenFfSEt1ZTNRVnhWeThreVQtN1lSRzhpdHgxaVZKS2RELU91S09tWnFYS0ZRZkRnU3pFZVZ0OVRvelhuZmhlZV9BRjN5ei00TQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-28T20:54:45Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "aa79213a0989f32177708d7d7edbecc0c683e4e04e202db9181f8c46fb4df06d",
+      "title": "OpenAI Counterclaims Spark 2-Front AI Device Fight - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmstSG5hdUtjWEZJNmRCWlVROVl6SVZXSTBuWHYxMlEzTTZFUlM0S3A0U0VOWEswOFBweERsNm1EallhTzFCMk5WTC0yZ3NiNUs0REplRkFtbWpQdXM2UEZGWG93MkNuM1BySkJDMWhTTzRKcWJVNkhOb3Bfa0VkdEN6MFNfanBFaHVqb3FoTlhBN3BFMmxIaXRfOHNuQUU?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-27T15:08:42Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "358bfcfffffe34eb60dfddfc6af3d58f367fe6a90460e8c265f43e7a5d064e00",
+      "title": "Former staff and safety critics say Anthropic has drifted since its IPO - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU5BUVlpZU1PRVl0VjZnYjJhWWtOODNNUjQtQi1RYkFmT0pGN195WjdqSVhnZ2ZQTWVMMjhuNWczcEhDM0ItN1VZMEUtYVVWQW9Icy1URGpkVGQ2VVV0dUhJeFpKelJZbEdkRE40Ty1aMlRObExMTXN4bVBGcHlTZW5CbU5SRl9ETWlqVXhUbkVVQk9RU0Uw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T05:03:47Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "2c722394a819a7e1b72c6291f136d296a3b69b7790e4890d3f71a19bd8d21494",
+      "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-11-29T00:18:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "037222b7ffddcba40c15791fa3688fc324eecef776227976b2b205a326800f12",
+      "title": "Trump: Administration will make ‘super intelligence’ term ‘mandatory’ - Washington Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWxxX2FnbHYtY1VBTUJsRVA2SUlUREtEeXRaeVdmT080emZyaV96UTJ5SGlPNEFKdWttNVBScVk1OUVsaFpmWUJIT2x3ZXZCZDhoNFVYU1dBeWZ0LXlrRzk0MDl3WktySHVoSF9qb1Y2UHk2Z1l1Y1NhQTYxa2dILUMzcGhmWXhmZDE5Q3AwWlluWDg?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T02:53:36Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "bce6e41fa3dc9e185a2600147603c08034c549c186c75b106d8276cf024658d3",
+      "title": "How labour demand is changing as AI improves - CEPR",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T00:25:49Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "e73d43fcdcc6a86a7ef96fb0a4bd32be5176faddf89d944e653148840b365228",
+      "title": "China's ageing villages play host to AI talent hubs - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T03:05:29Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "ba705bb0633509dafbfd555ee055028e2487cc46b7d2adfc4ad06e7ee3022c47",
+      "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1d6NG1PMjRGN0lMX2lIUTM4Y0QxR09tdE5CX3BrY1JJaXBWRU1BczBxekdPUDFUcDQzM0gyd1I4RmVheC1SbXVfT2hHalJ2aWd3UUpJMG5hb0V3M0FaMENXZTh3R3MxU09hWHBKdTdfNUtyY3NZSW5kYVphVHNXdEx0N2Q5dTZnN3VxWHRfZHQ5SGx5eXE0WkQ3SG9jM2lpTFdvaW5tUHgzcEVZRTM0cVRUUk1ZT1Jielo4VFd6LVZtdEw4WTYxa1ZXczFYTVpnMkE?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T03:18:04Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "4f89d72e532fcd99cfd8c2f11fbbf4eb967716c89d5c7371f79ef5d2f8981c91",
+      "title": "China’s aging villages play host to AI talent hubs - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T02:52:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "0de893f8748d96e30064eb9aeb609bb883695e149e801a8b97325b230cf5deef",
+      "title": "Checks and Balance newsletter: How GTA helped build the AI revolution - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3pKQ29acmlBRW84OUxNd1ZTVlJQTERKb01ieVBaeng3QVJseFR1aGpiQ2Y4M2duS2VlMTlDNTJRRU9UZzdoQWRpa2tHY2F4N0VkMTdCeEZTY2k1QnJLb0QwUXoxaGRjeW4yMk5KSXhidmhtS1RacE9CQWI3MWFGZVNFSlNnX0tLNnVESnBaUnVMcHNOZXFuWjJPQ0N3Z0Y4OHZ6bnRSeHZuODVPTU9FaDRYVkRWQVZNQjU0?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-28T11:14:32Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "eb23274e5578e1e2ee7143aad747b1ed6663fce1dbbd4d19497a1005e8a78437",
+      "title": "Stop the apocalypse! But how? - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmNReUU5cjVqUVVTdm9FLWh4VFZmd0xQUXRvTzg2X08tcWRoRlJSMEx5dHVDVmZSSnk5TUVnZW9PQ3JjVkNiYXZIYks4Q0t2RTdGMlFBT0d2VGdIaWNuM0ZCTlY4WVhWWV9yTUlJSlg3Vm1lM2JDTTZ5TmRDb2RFV3B4QXNGcG1lcVBzS2dqT09tcUJ6RXNuVzVma0JJM3hX?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T00:15:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "fd6467895b7fe0f3edca8f297d21239b7c0a47955bdd08ab743717200ad05e7b",
+      "title": "UK Oak National Academy Publishes 2025 to 2026 Annual Report on Open Curriculum and AI Tools - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDJhZmtBNU1pMWhkUU9FMENRWWtJQ0pjUXUyX1N3Q0hUN19PaXlTcm1LQmplQUxfVTdOR0JCMm9lWFMybWt1VXpYTmxwd0RBdmhrU2JiZ3E1UG1NcDdxZkxJTzJyVVBFaUR3T1JQbXNlLWRIdnhFZ2RNbzg0SVdCcHZPOVJFNjlCZkVXbUcwdzZHaWdndm93MkhXV1BYcmJvd2c?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T02:53:08Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "9f3da0e04e8fe2b8c33928685485099f526978b16cb936d5154fd910b6cbfb37",
+      "title": "AI agents are not laying people off, they are closing off junior employment - Observatorio Blockchain",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRUZMQUNDMTJiYTlPRFliLWxBZVozeGhKM0g2UW1pd2ZReXVSUTd3S2dCWC1vY0Y5Q0VxSWJGMkNCLVdYOTRCdW16VVQ1cXRiNFpCMzlJZ1Q2MHZ5b04zaE1yWnZjc0dLVEUwd3NPalZlX0NKcTZPRTZHNUw5b3Q2S2czYTh1VVk?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-28T16:00:03Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "35d6ee570809efc3a58bf57c765cc4bbc915d8591605c73ccd9a4f4d443102a3",
+      "title": "The worldwide artificial intelligence (AI) craze is threatening Japanese shrines. This is because th.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BVUJvUExFSkNXQUZrd184bjFIYkZfLU1JNjROYjFfbkFKaU5FaXlfTFkyZUltNXJ0UkVVNkxfR2lVMFZxb253NHE1Q1Vya0U?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T03:14:42Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "bbdd8b9e9e382b18aaba5e766e8f5d67c867a5e153134f291a77e8ca4249106e",
+      "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeGJQNFBqbWV2STRkamV0SW5MWmltazhwNkU5MFV5b0pkSjlTMHF4QlBxT0dzN09icEdxVzB0U3FXR2JUY3BkYXJpd0pTVnBiY0JLQTBjcjJWNGljTTk2akFkYldlOVJmRUExdjMxSjBZSEMybHkxY2hJaldaUEp5TVNPdDhoLXJMeUk0WW5TMTJNSTJWVEpKdktpcnBqaWdMTTBwaEhhbHFXbU84OXJxVWdvYWNWNWJjWUI2MThKVUxKNkZCUDZTVjgwU3FIYlpwdTR0aWY4eGV3c0JCMU40VE9wY091U05KaFHSAfABQVVfeXFMT1Z3Tms1NDJ3blNNRzJlWVBHeDh6cms4RTRlSlJSZFpZOEFtX3NwSm45b3JZbHVMTWFtMXhZRU5qNEQyci1RMnZCUGliUGQ5QURSRGVscUlvWDNyaVVTM3BpYTBlUW1yRXZidVlyNkNHVmRzQThpYUVlSDBhOVBrVlRIWFpyV0tac3Bsb2ptTi00LXJrME9mMHlJOExqSGxER1N4UF9TbWNSX3lzdWVUdGRyLTdGdWQ2Q3BnTm5VZFNBR3ZyaHd2RmptSnBTTm5yU3JwdzEtSUZGbFNsUFpsSjhJcXBBQWYzX1JUdzFvY29W?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-29T03:39:35Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "284b5f60f971804b711465b3c9d019c3529c00c1f75e52b00d2ab5783a2d5187",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-28T14:00:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "3c03de061bd3b982a5aaa15c7725f7e094b4b5b9717e1d58032cbf7de04c554e",
+      "title": "Donald Trump rages as Fox News refuses to use term 'Super Intelligence' for AI - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BVzkxd0hKaC10R0dXVFAtM2x5ZW1ucnUtRk5SaG1qUFVzcklTdTh0a2lXN1VEWUI0UzJ4YkdJV2ptYVRXQXFNRlg0QTV3bWNTbHlpdHVHTXdONE11ZWtwUVFBX1JkSU5nN1RDazdtX2JtTmtCMkRHaGc0OA?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-11-28T23:04:46Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "5c23800ce1c38826d8ed763ccef9cabaf2757c12c27f986807eeb375e8894948",
+      "title": "郑南宁院士向中央政治局汇报人工智能的报告全文 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9teUtLQzdFU19QcEhfUGRkT0VOeWNNTnprVlNRWTdSelc3UU9pUnRldElHVnZYYVkxN2d2UlVrVWVvcVhUVjU3NjM5U2wzMU5xVkFfdVVhMnJXblVLVm94TFVhR3lzc0FFdHdaaG9Cd1FqNUFXNktnaw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:59:54Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "b66ae4516cfdd5dcc39834ef29c4f57af3c2cd8abd69fc9fa6633bb1407436ba",
+      "title": "支持源码交付的AI智能体开发公司有哪些?2026软件开发优秀企业盘点 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGc2cE16VTB4X1BTaTAtcFE0MDhhZ1NUMG16US1hLTZOWlk0X3lKbkRWN09BN0lUcWZLbmxDX1djcThZVnFqeDM5NHNaUHY0bndXQncyT0R4OFh1c1ZXek8xZVZtTmRTMkVHTmZEVzg4NmxNY2hTZWp2Z09aMmw0RXZjNkt3bGRKSTd0dDJuRQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T04:59:25Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "edb23e7fb78facb2dd419a6b7789e928ee9fde24749c4b9c75ed697d4ef9a5a5",
+      "title": "聚智向新 共创未来——赣江新区软件智能体产业生态大会举行 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2RsQ0M4XzVFTVhycWU5MkRodkp0SnFoNVVlME14V0hJbFJNOUxMM0ZCeVlCR0dpejhUUk82YWw3MEQ3Y2ZhVmJudFVMS1prNmdDc0dNVHBmbnVNb1B2YlFlaFRVYXZFZU9SaWZEeHNjMk9EWC1VeFFIdGF6dUZtYkxOa1hZYnl4ek1YNVFYY2JIeEliR3hJZFNuZXpUejBUR2s3N0hxSWFWdzIyalUwbVp1YjdxQ0w5SC1LbUx4SVJ3azY2ZklENG9ZV01ubDhGT1RPNDFvQTJ1dw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-27T08:18:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "225e478412d97f8ac0afbf39f533983a45ab8dcfd83c1d9d249f13c2f7873133",
+      "title": "2026年横琴粤澳深度合作区人工智能大赛开赛 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFBPUWExRS11TVZXUkFvVnBFOElsSzREX2VmY3ZJckd6ZlVDeEFqNEp3QTZWc1B1YnBWdVJUS3RhVTZSelBmel92LW9lRk9feWhPSG9yaHFzYndhaFB2NEJSZEs1RUZBbENESFh6MkxHY2dZMFE1X1U2NGZJT3VpUzdGcUVhZGxxNG5Z?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:37:30Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "a257c4b6506687a148f2dc230b57aae5dd7f3d8722f52d0cd4c897a32fc0bffc",
+      "title": "AI赋能场景风控 数据激活保险新动能 - 人民网-福建频道",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JRVRxNlh6M3ZjWWNpUVNlYjJoTTlMbkpFamZjSEpLUm5MN3VqQVJudkFyYlBLT2o0NjQxbDNBWTNqdkNpbFJYSVhzOGN3Z2FSLUd3RnJZN3ZiaWdTREppeXFoMDBvbEotM0E?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:37:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "14b09bc64094814e18056905956787a0655d95f0b6d41001e28e4495a6912d10",
+      "title": "天融信：以“1+3+X”防护体系护航AI应用安全落地 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aUVZIbGRhYm0xZGRJaXcxQXlBN2U3emZjdk80YjJpS2JSbEVwYTlhSHVHcUdMZXVVZnJnUm5iczlVSlF0bUZiRnlRU2djX2R4QTkzdWJUQUtyVTdxczktemtR?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:04:49Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "a84cffcb43a87c22d8e68480d3bd431f1f03c760d95d064d24c8cde53d8f977f",
+      "title": "以人工智能赋能物流自动化升级 - 江苏省委新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU5IOVpOZjI4RnlsdGlpRVlwa09NV0ZyN3BCT2JIamZWcXVNTjZQRnpzVklNZ25WTE8tcm0yMzc1YU5GS2pudVZMTGdEY3Nwa2Y5amhqSjBtVHlFblQwWTExc3BjYmNUQ1ZEbFVoZE1DTnZVdkZVMkRyRVdyQk5MS3NqUHczSjhW?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:23:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "3f021ef8b21d8cac851f99faf2bc2f6e18f7582ddb6fc2e914dac1cf9b114a7a",
+      "title": "祁阳二中在永州“人工智能+教育”活动周交出县域高中数字化转型可复制样本 - 红网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YX0FmM2NwLXlqZ20ySHFKYUtVMjYxd05tTUNJM3hEWUtqbmJfM3JTSmRDRC1jbzNoLXZSQ0VxenZjQUlpRXRnS0dpS19ZMU5VMGtLWUxZLXF3dVpHbFU1c0Vn?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:07:57Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "690c853f0673fac16178c52e5ab6afe1fa646df03d82b885fb7d6f9db00f221e",
+      "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组成立 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxSjNTTE8ySnY0T2dlSi02QnVOVUR6bDdDQ3RrQ1BRZmJrYXhtNE1ZOWwxUWJHZWJPcF9jV1NqSVJydkdkdHh1Rmk3S0Z0blB4T1dOcVoxUlY1X21PdUU2bmJB?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T04:13:30Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "864c889a7bfaaa3fb7207ea7f4fef7ebc04850179c74b50003751943ccbe35a2",
+      "title": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机 - 新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55SS1rei10T0FaUVV2YjNoejVSTjY4MWRuYS14TVFieHlwcEl3aW5ydUVMdFdKWjRkSzlKNExVb0Iybjc2dFRJTkZvcFN6RGJCV1FsY2wySExQb3ZVeFh2eHVtcXNkZXVOXzdiaC1JLURzWXNBSFdQXy1R?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:59:59Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "b57c0d89e521da91dc9ce4be3e36291b65a8fd5ee97fc37cfe480ea0a0242b99",
+      "title": "杭州制造借势AI渐绘新图景 - 新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BTjNqOWdWUGRxZDhDSzBKQ2xDOFlpSEVmM2Z6QllqWlBoV1RLc2d1SDNuUUVLdDFMNGZhVVgwYWk0STZ1bVpMQnNWX0hLOUs0bDNGWmFxeXlqcTZZQmpFLTFXQzVDU2dMSW9wMThrbHNDZmVGcXFRTDNR?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:59:59Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "d7c7cc6ee5ff03385b0d32b40554e8f2a201862a119ee07cbe835171f6ec3dfc",
+      "title": "特朗普称美证交会拟强制使用“超级智能”取代“人工智能” - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Q2hFTW9uQklaUk4xc2h3NDg5RzNiOEJhaWQ5R0hxNDdHY3lNZzVUT3RtZlQ2cDh4X1VucUJ4OWJtcVBnZTY3MHoyOEVwQ0RDbjN2Uk9NS1dRMUVfVGw3QjU5WEpQRi1UVTRB?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:40:58Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "d28ae86d9122072b2724a93a11411a5f0577fd277db7a1fcf54edbb14d1263b6",
+      "title": "华为：从被美国制裁到成为中国人工智能战略的核心 - 纽约时报中文网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94bFQwT0J5RTNtNTNhdzJyWUNxUUJGWlROZUxIbzZhZll4OXN6NVdLMHdvZExhZVdIVlUtcUFzVmNBZ1dWUHVCdEhWMktUcjhKMEt0VnotcWhJM1o5RC14b2dhUFk0VU9IS3haTUpaaHg?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-26T19:07:14Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "39df9b172ae5a8014a85c7bb73046a51044203056b2759016ec32cca1cd6067b",
+      "title": "全球人工智能政策实践：以创新为导向的国家战略与治理范式重构 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTEhJRDE4RjR0eGFwOUNwOTlYbF8yTUVjSzFxR2x3V2NxMUZvbWJvY0pGeDVxdndaaTNjZ0xkYzJTRDc1R0RnWmUwMDBYYm5BVFlxTkVnUmhhU0ZNVmNZbTVuTVB1X25sQzljdWxBSF9qdFlEcWJHQ1F4Y2lEQTVpcDMtUjlkTDZ5ZVZTMQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:18:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "c4e727576c4ff7d77fe86d3dca5c2aa89549fe1dd33fd6bd4087ab15f57acc6e",
+      "title": "县域机床企业敢和国外巨头掰手腕？国产工业母机，靠AI换道超车 - 山东宣传网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSVJfTmlCY2d4cU5OR3ZpekZtYTRvQXBValAxT0oySElhRXR4Q1dKZXlTeVJjMGs2VEdSbGZFV2VrVjdnSWFwNUxwZ0E4clFiU2NpNk5KaVlydmdWYS1fd1dkUXdIdjd1bk1XSXdjRQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:42:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "2112944ba24243f36c4c3373f9f9936b740c99f463c08adbcf3eee0390e643ae",
+      "title": "【财经分析】AI重塑城市地下管网治理打开产业增长空间- 中国金融信息网 - 中国金融信息网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5NUloc1NGQm9sVVNxNjFnVVR4ZW1mZ3NINFI0R3V0NERGRDU2cmcxc203R1kxcVZnMmJPWXFWekY2QWlVUFpJbTZMMUc1V0Z1VXpCaV9tT2pGSWt6UFVjR05KdFlEN1k?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:06:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "2267dbc54e84f66a5afb49d8ca30105dd805aa502b989e07f3e8edd626119493",
+      "title": "对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tX21OOHdhSVlvaktIUVI0TkY1cGNVUFVZTmpJZDZUa29WSWgteGVXSEFxTUllcGExcEdLRlBhLWF3eWs5SWI3UDdHV0Q0WUZVSGlmUXEyTkdDWk1kTndmVk9B?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T04:18:52Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "7e921d334cdefc344ddc3f0f0609da7457da615b2eb79bf882d451c183a04182",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon 北京 - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wcHlpOG1yQmR4S0ExWXphOTRxYVpNR0R2UEJHQ2taYXQ1Y1c0eGpVcWVSa0dGNGVzbTV6WGN6M3A4VENrM000TzBwRWoxVVVpbTM0bENDS3hQTzZCdXc?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T02:02:10Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "86171cf6fe050a9b5b286a9c662336997193ca7a4760e3d485fe3f988a0eedb4",
+      "title": "AI“命名地”停止招生数学博士，我们还要“学好数理化”吗？｜锋面评论 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03cmtyWDRQNDhVX1g1bzRKSExFWWNTcGtUU2ZqLWVpeXowXzlYdDk5MHZ3eF8zUFVqeUlDenFQUGhXMlhla3ZFbUJYb3BhWk9HS2RpUGtpaER0eWtzNHc?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:11:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "b98d2424ba45ddc9f6ce971c025389fd5841915715dbc53eea68ed5c78c67543",
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端 - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WenMzbnp6b2FoUmE2LWZhYXVnc3lRT3JUNnFDOXpwRVFCYmU2OGNnWERBMW5BV05KTDVzY3NWRG1FUUVvV205cDBpb3B2VmhuQjZPY2tFYVNNOF9CNkE?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:11:15Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "c032b73e72db1d2eef9941bc1acb8fbe46d50a8e8178c85fdb3a2a60a24efff9",
+      "title": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43R2E3ZURYY015aGlISTZ4ZkhhUDkxbmptSjMwMklOeEF0blRIeTY3akJuOGFkN25wMWVZTldzMzFaekFUcjN6SVd3UVV5Z1BoaGlFVGtnU084MF9kUlRBWWZuQzBxcGoxMkhncjVrdUFrV1hpamZnbQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:49:45Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "af8431134a0f3ffda7ded98154c8b3cada885d72c83545377fed8cc3cc341951",
+      "title": "2026世界生命科技大会在横琴举行，AI赋能医学成焦点 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFhwM3NIOW40VFBXbzZOM3pzNWM3c3F5S253SWV2M3NMOTRvd1p3dnhYRjZHWk9xM05sLV9sLVdtTGFoMzhBY2RlRnRLWENsMUxfc043VkJEbWluYWJZZVR5TlRsWFRxR1VSSGVIUDJCUnprLXVOc2psOTE2MGUyWVFSQkU0R3pzS1k4dQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:59:39Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "9a21b1a5270aa57a5582e2eb2ca5ea859946107523ccacc253ca971ed09d7d47",
+      "title": "专家：前沿AI公司，或已掌握密码学重磅发现 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmJFVEhHZmozazdZNm1UNzg1VEMzdzJvMTByYkZ5YklRenNuX0N3aFExNjFVZVR3ZGE3RWlvTGJVVTlOeW5EVG5RLXp0Z0RkYkozOGVfbHRhWnpJS1J3eTU5aDlzS1RhODV1UTFCOURrUVpFekp0Xy1pZmN6MHYwLWtEMEwycHJmY1hfakJFYw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:08:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "7b61d615c546c6e979da0ac0b6a2104fe0a5a80acdce494135588bb8d2dbff29",
+      "title": "基于人工智能的术前CT身体成分表型分析及其与结直肠癌患者术后并发症的关联研究 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yaE9LZWtuZzd6U0t3dmJ1VlhHOUZEbnI2MnozN2xoV0lQTDFBMUVJNjNNV0ZJWlMyeU5YZ2ROSnFnM1h4Z0g5RlZ6ZDdyN2dYSzJjY3lPZnVHWkhzaVczR0F4TDkwd2hMRk5lRGRn?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T23:57:21Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "f04cdffafecdc15c74943457e28530825450edea6eb686a7d70b920f34eb33ff",
+      "title": "AI时代，如何更好培养青少年社会与情感能力？ - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ET01zSnRqU1ROVVhNb1I1YnMtVGs2X1V1aFI2NEFjMUd0RzYwRWoxdW51MklmN0xfczVtWU9RYW9LN0t3SEtyTWxEWTlWeXhoVm9BOUVvTVhYMWJMVU1URUxjTlNKSzNYaDA0SmZSd2tGUQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:43:07Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "0690fcb6d929d87a7674804bb369ab46ab7cf70e0010ce5766b5b9ed9611a718",
+      "title": "综述：基于人工智能心电图预测儿童左心室收缩功能障碍的系统综述与荟萃分析 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FOEhoWmhoMUJqTXZXWjdUUXdrUmdSaWp3NGJueGRRSUNlR2dkemlqa1JmN2NKR1Y4Rm9YSnA0bEx3VE9BZkJ6VVUtT1V6V21oSVQ5TzlBVTd0czhFd1R4SGVxMlA1RV9ZT0lSNW1B?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T23:57:21Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "0a5e6817e185e18c0805b12fd40a9323b7a4a195db44cdac0f6641f8276a023e",
+      "title": "玉泉“跑”出 会炸鸡排的机器人 - 杭州网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RcVZGQXZMWXJYX1dmOXZIYkduYUtHcm8wTFlNYmpvNzJnQzJZNmxyb1lsM3pwUC14V3BtSmtfY1ZSWlpLTVAtdWJNTjJNX0hSUGp1TmdiY1VIS2txTTVLQ01JZ2piU29zTS1LRHln?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:02:06Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "d163bb8fe21dc0007d9c62cb18005d2bdd1164dd77d295e013d2d0c8285970da",
+      "title": "“评估一致性”指标评价人工智能生成胸片随访报告的间期变化忠实度：模型比较、专家校准及严格程度影响 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wWEVOVzE1anFJcm5kTVZqak9iY0NnNXI2bFc2aWViUnh6XzdyMDNvUmlSc2tRNFFIVHFoaFNmTFFLN21DdEhCN2tSQjIzcXFtc1FXbkZUQjVleVdmNlJ6SC1oeVQxVlhxVGRrbkhB?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T23:57:21Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "bc26f1d5efcd6333faa45e079bd3ad28b5de23f7f13efa5fb3b83231fd298958",
+      "title": "自学人工智能创业 印度神童获邀与普京见面 - 8world",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlpxSk5nVFh5VVB2Q0dMYldNVDVPdlYxQi1jbWhkOHBDV0xCSW5rc0ZZNEdRLWVxU044OWx0RVRIbS1KNDhSOXFMRWFZa2FsYnhLRHY1V1lBUkIxSVlZdkhXVGJES2VoSE9KbDBWalgxS2NfR3JnOHlHNXhydW5sc1dRdGFtTzZCdmRubThkWVctNnFTOVhSRU5tS0NsR0t2eTcw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T02:49:27Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "0d21b3e4a176c4c4dd329c827f8cba14b30ad2199e2657f3d6af14c6a044587f",
+      "title": "AI驱动汽车产业体系化变革 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10eTBmYTdMYzczV0ZmR1lKNlUtYmtPN1QtWGtPOHhmN2FkaHlBalhXbTk4OTBOSWRXbEJuenhVSEo3a2JtOEJGM1JkRkYycEpuSkRsaFBMdlVBZUNlNVpvb215QmlSZC0tOTZYeWR0NUlEMGtPNV9hTHpmTWVpUQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:13:14Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "3ac1338831be6e68c9c0839f9350f62f2bf5570ece4df1b7a7146ec382e5de75",
+      "title": "从使用政策到课堂实践：生成式人工智能教学干预对编程导论课程学习的影响——一项随机对照试验 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMejBrbzEwcHd0LTRTR05LQWd2Z2Q0UEFaUHYxbUQ1NnNtRFZkcnl1WG9lQjBPUExnR2ZaSE1KalNpTXNfZTBwRl8zNV8tR3QwdGJKSFZQMnhvOTU5YUNNVTIxNGUtd0tsM3FYZkFB?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T23:57:21Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "662cc112945e63896fbaa4b24e73c0884dc60f62ef4a8ac05d9a40a9fde22281",
+      "title": "芜湖首发， 畅聊《西游记》，追问AI！ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hdUdnVHhMLUJqaFZMZHZtdEdYd0NOM280eDkwYmNSVTV4MXh6TklJdjN6MmpWdVRaUkNEc1YtZDFZd2VZUzlON1ZOdlBXM1JzWVpRdS1wVzhlZHVOMU5KVQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T02:50:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "ea9f11c4a42c28d32b8d9b336be2d78e0dc697ae0af104d7fd7aab8ce1ad0431",
+      "title": "又“宕机”了！西方“网络事件”因何频出？ - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HN1IwVmFMS29VWnFOOXFwYVVBcUpZbWd6Vm5WVlhsTl9SM2ZCY2tQMEJsYndiX3JFZGhTYmFvcnZYZHBRY1ozQmVYN2FaUnBManRJdC1ZTGliQkl3Y1E?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T00:13:46Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "ce72f1873a9ac09c9d61fe072499aa1e2a81db014ae173622256b2a801499d07",
+      "title": "谷歌AI强攻整数分解，34年算法或迎突破！连发6篇论文纯AI写 - 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yb29xRWRUR0hrem5ZamJqTi1iRFE5cWdZd3d1LXRySjhPRkJwUzBmQkcxb2VfVGU3NnV0Y2JwelBmTUdXZ3VvZQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T03:30:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "27da7f93c4940907665ee0667c656cb4a1b05d619394614727fadf2b6bc5e9ef",
+      "title": "以赛促研、数智赋能，全省高中历史教师齐聚镇江中学切磋教学 - 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OQTlYN3FlcW5mOGFZLUprUDk5eGM4aTFOcEh3emtUZE1oQVpwQjBxYkdQUXRfN3VFSjFMdVlyM1JYOXh4Y0c3MTE5RldTRW1FeVlEZG5Bdkx1bjFxTWthc2hpWnRCbGZ5LXIwTTY5Yw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T04:07:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "a8f3f7d182d60ed45d6c5ecfdc155818fe31c7a289872534f15cbf2830c41f5a",
+      "title": "第三届瓦卡奖深圳揭晓 龙岗聘任首批AI创意顾问 - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMWEN6eGJyTWpyRUFMWDc0QjUtYUk4cVVudHktVzdxMmVZWGZjLTJGeThlRUltbXFLY010eWFNdmZYeDZxT243QUdEdGdUWGJBcTFfc1d6aXU3MUVyYVhnSFltRzhsM3plaHc?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:05:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "f5b7b13eae6d4465b41d6f091e587c9c0b2a2794acfe1ffc2e6e1affdcb426c3",
+      "title": "AI与时尚碰撞，两千余名大学生比拼创意 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QRlNRcTNnREhqaVc2WlNNMi1ZNDVubUJBdjIxZkN0OGkyblFDVEJ4cV9taTRxaGR5aEcyYXFja0daNGk3aHBNR3lVTkJsTHBPUlQxdDJPczVWUGtXcVJ6cVZ2WXJOMmVkZ3lveENBZVY?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T12:09:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "09bfa1fd2d8c27cb9ce6ab398856629283006a2be26f9ff7bd2e1b779cedcd4c",
+      "title": "横琴人工智能大赛珠海开赛 澳门参赛人数创新高 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KM0JLeEZTWVAzRWFPMTlPdDBnVV9fUnZrSXRodUFoU0xPT25QdmRCeXhYdllKTllpYmh0eXdEZUFXdkVsVTdCUGJmOWdGYXl6cjlfUllwdFljQmZQbFFOWnZWaEYyNHlzZlowREMyRzBHUQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T12:09:55Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "e718b063f12b63ebeecd6a9aec59b6df13301b0eeec33d4d1476f8689dd770a5",
+      "title": "相约人工智能论坛｜汇聚全球科学家，共探AI未来_全球_新闻 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yTjd6dUtkczB2ZnhfanZvZkJtYWx0WFFhRDBTU3hUZTQtMm1nNkNVeWgwYW9IWFhFR09DNkJxUklBQkJUMUFoY01BTmRkZ3J1T3ZBNE1pdWJpOWJVcnc?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T01:33:00Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "ba058bd339a2f8af8cdedf0e16b613cfa878d820d7bd222b9d228a0bc4ad8b83",
+      "title": "DeepSeek给智能装上了“电表” - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CY21pWGJISFZwbzliRGhtLXVDdndMUmt1dzdmLWl4MEp4Z1B6YmJ3UThTZDRFUDhSdnVoQVk2LXU0dkpCbC1SZ2s2SEFtVVdpZHJsam04aGotN2NRd3VqSGhGREZUSzQ1YlFvazlfYWVndlB5SWw2X2RBMHhxRzA?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T11:46:15Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "c75e80981ebaaa15b43e158b60b963beb585b9cff48f18a53b3ea52c05bded72",
+      "title": "天融信：以“1+3+X”防护体系护航AI应用安全落地 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14UFUta2VWYVRhcFlmVWdXWExiVGtyY0ZaWklyVVlNSjl6TDBLa3NpZXFDY0M4M0NrTUxBTzFhLUNIa1ZTUzNRdFNwOWJpWEVPUkE4WmF5R09Ld2VJSm9Ka1JQN2VZTzBuZTI3WFRtQ1NzU0lTa1ZCMA?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-29T02:53:24Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
+    {
+      "id": "cf59b6146c493547c37bdad65664bc4d1da59d7b52c577518720f7c0f501ce8c",
+      "title": "AI时代投资如何避险？解读最高法人工智能纠纷新规里的维权密码 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EMzI1ZkcydEVRbHF4MXRON0xSalMyVFNkbERBOU02VUNoSU1YdE81Y3BNak44RzB1elZuWnB2RVVsWXNiS2Z4ZUl3LUtTbHBhMk85N1pJeUt3aTZCZTlrYWwwRDF2SkVDaHRHWkw1Ml9RUQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-11-28T09:48:56Z",
+      "first_seen": "2026-11-29T05:08:32Z"
+    },
     {
       "id": "bac1777f48c1ef94d615abd6ec15836da84850837b9fd8a1a30e31da33ea790e",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
