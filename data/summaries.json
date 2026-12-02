@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-01T20:59:19Z"
+      "retry_after": "2026-12-02T17:02:31Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3251,6 +3251,70 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-01T19:59:22Z"
+    },
+    "38c35aacca94d0ae047fbcb78b3ab2f23def2682cfb72d86f78f8f27f56d672a": {
+      "title_zh": "英伟达与亚马逊云科技（AWS）在Amazon EC2上推出Vera Rubin架构的通用版本，推进智能体与具身AI发展",
+      "summary": [
+        "亚马逊云科技（AWS）宣布搭载英伟达Vera Rubin平台的Amazon EC2 P7 UltraServers和实例正式全面可用。",
+        "双方深化合作，将英伟达的最新基础设施、AI模型、数据处理和机器人技术整合至AWS服务中。",
+        "此次合作旨在加速大模型训练、推理、智能体（Agentic AI）以及具身AI和机器人开发工作流。"
+      ],
+      "company": [
+        "NVIDIA",
+        "AWS",
+        "Datadog",
+        "Salesforce",
+        "Fauna Robotics",
+        "H Company",
+        "MassRobotics"
+      ],
+      "topics": [
+        "云计算",
+        "人工智能",
+        "硬件与基础设施",
+        "具身智能与机器人"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-02T16:02:34Z"
+    },
+    "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd": {
+      "title_zh": "CellGemma：预测细胞反应以加速癌症研究",
+      "summary": [
+        "Google DeepMind推出了新一代开源基础模型CellGemma，用于预测人类细胞对候选药物和基因靶点的反应。",
+        "该模型基于Gemma 4 E4B架构，体量轻量，可在单台工作站GPU上运行，已在实验室中成功应用于协助克服CAR-T免疫疗法的耐药性。",
+        "CellGemma以开源Apache 2.0许可证发布，旨在帮助全球科研人员进行虚拟药物筛选和疾病建模研究。"
+      ],
+      "company": [
+        "Google DeepMind",
+        "Google"
+      ],
+      "topics": [
+        "人工智能",
+        "生物医药",
+        "开源模型",
+        "癌症研究"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-02T16:02:34Z"
+    },
+    "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91": {
+      "title_zh": "使用Google Antigravity进行准确的科学数据策划与引用验证",
+      "summary": [
+        "Google在其智能科学工作台Antigravity中引入了新的科学文献定制功能，旨在帮助研究人员加速科学发现。",
+        "推出数据集策展人（Dataset Curator），可跨PDF、图表和补充材料提取并结合定量与定性数据，实现溯源跟踪。",
+        "推出引用验证器（Citation Checker），通过比对权威数据库和文本逻辑来审核科学论文，防止虚假引用。"
+      ],
+      "company": [
+        "Google"
+      ],
+      "topics": [
+        "人工智能",
+        "科学研究",
+        "数据处理",
+        "智能工作台"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-02T16:02:34Z"
     }
   },
   "quota": {
@@ -3271,10 +3335,11 @@
     "2026-11-28": 4,
     "2026-11-29": 3,
     "2026-11-30": 2,
-    "2026-12-01": 2
+    "2026-12-01": 2,
+    "2026-12-02": 1
   },
   "last_run": {
-    "time": "2026-12-01T19:59:22Z",
+    "time": "2026-12-02T16:02:34Z",
     "attempted": 3,
     "succeeded": 3
   }
