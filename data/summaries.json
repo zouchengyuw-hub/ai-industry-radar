@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-05T10:07:46Z"
+      "retry_after": "2026-12-05T18:58:15Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3442,8 +3442,28 @@
       "summarized_at": "2026-12-05T01:11:29Z"
     },
     "01df601e34740c0609b790948f6b36548e590fe94020c128b2401919b2885c4c": {
-      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
-      "retry_after": "2026-12-05T11:07:49Z"
+      "title_zh": "NVIDIA的Rory Kelleher：在医疗健康领域，AI代理正走向床位与实验室",
+      "summary": [
+        "NVIDIA高管在GTC华盛顿特区会议上强调，超级智能和专业化AI代理可以帮助应对全球医疗人员短缺并加速医疗突破。",
+        "NVIDIA展示了多款医疗与生命科学加速工具，如Parabricks、MONAI以及BioNeMo开源模型CodonFM 5B等。",
+        "医疗机构和生物技术公司（如Therna Biosciences和Nesa）正在利用NVIDIA的技术开发个性化药物及部署虚拟护理解决方案。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Radiology Partners",
+        "Aidoc",
+        "Therna Biosciences",
+        "Nesa",
+        "UT Health San Antonio"
+      ],
+      "topics": [
+        "医疗健康",
+        "人工智能",
+        "GPU加速",
+        "生命科学"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T17:58:18Z"
     },
     "bf8ca1f193d0a6c2772a27781fc06dd6f326a8838add075dec8df1e8eba51672": {
       "title_zh": "NVIDIA 的 Gilad Shainer：网络将服务器机架连接成“一台计算机”",
@@ -3544,12 +3564,51 @@
       "summarized_at": "2026-12-05T01:11:29Z"
     },
     "d6b6a32a1b442e60a7d2dde214ffe6045c07d22c1894ab89c08c489b616d3e07": {
-      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
-      "retry_after": "2026-12-05T11:07:49Z"
+      "title_zh": "Google 2026年11月发布的最新AI动态",
+      "summary": [
+        "Google推出了扩展的Gemini 4系列模型（Neon、Carbon和Hydrogen），以及实时世界生成模型Genie 4和扩展视频创作工具Gemini Omni 1.2 Flash。",
+        "多项AI功能和Gemini Intelligence深度集成至Google Search、Pixel 10、Workspace、Apple CarPlay以及全新的智能眼镜中。",
+        "Google扩展了第八代TPU产品线，并推出了利用AlphaGenome 2加速疾病研究的科学突破。"
+      ],
+      "company": [
+        "Google",
+        "Google DeepMind",
+        "Samsung",
+        "Gentle Monster",
+        "Warby Parker",
+        "Apple"
+      ],
+      "topics": [
+        "人工智能",
+        "大语言模型",
+        "硬件与基础设施",
+        "医疗健康"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T17:58:18Z"
     },
     "3a538bff38163b686dee4c7f86a3b6a040ec23e35ebacde4c0642eac7d7cef43": {
       "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
       "retry_after": "2026-12-05T11:07:49Z"
+    },
+    "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c": {
+      "title_zh": "OpenAI与Anthropic关于密码学最新进展的联合声明",
+      "summary": [
+        "OpenAI和Anthropic的研究人员在测试未发布模型时，各自发现了保护互联网的底层密码学数学中长期存在的弱点。",
+        "两家公司已迅速向美国政府报告了这些弱点，积极配合政府披露咨询，并将各自系统的迁移时间提前至2027年上半年。",
+        "两家公司限制了对这些发现的访问，加强了对最强模型的安全控制，以防止其被利用来开发新的攻击。"
+      ],
+      "company": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "topics": [
+        "密码学",
+        "人工智能安全",
+        "后量子密码学"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T17:58:18Z"
     }
   },
   "quota": {
@@ -3574,11 +3633,11 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
-    "2026-12-05": 2
+    "2026-12-05": 3
   },
   "last_run": {
-    "time": "2026-12-05T09:07:49Z",
+    "time": "2026-12-05T17:58:18Z",
     "attempted": 3,
-    "succeeded": 0
+    "succeeded": 3
   }
 }
