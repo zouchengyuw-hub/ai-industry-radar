@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-05T02:11:22Z"
+      "retry_after": "2026-12-05T10:07:46Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3442,8 +3442,8 @@
       "summarized_at": "2026-12-05T01:11:29Z"
     },
     "01df601e34740c0609b790948f6b36548e590fe94020c128b2401919b2885c4c": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-04T09:52:47Z"
+      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
+      "retry_after": "2026-12-05T11:07:49Z"
     },
     "bf8ca1f193d0a6c2772a27781fc06dd6f326a8838add075dec8df1e8eba51672": {
       "title_zh": "NVIDIA 的 Gilad Shainer：网络将服务器机架连接成“一台计算机”",
@@ -3542,6 +3542,14 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-05T01:11:29Z"
+    },
+    "d6b6a32a1b442e60a7d2dde214ffe6045c07d22c1894ab89c08c489b616d3e07": {
+      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
+      "retry_after": "2026-12-05T11:07:49Z"
+    },
+    "3a538bff38163b686dee4c7f86a3b6a040ec23e35ebacde4c0642eac7d7cef43": {
+      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
+      "retry_after": "2026-12-05T11:07:49Z"
     }
   },
   "quota": {
@@ -3566,11 +3574,11 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "last_run": {
-    "time": "2026-12-05T01:11:29Z",
+    "time": "2026-12-05T09:07:49Z",
     "attempted": 3,
-    "succeeded": 3
+    "succeeded": 0
   }
 }
