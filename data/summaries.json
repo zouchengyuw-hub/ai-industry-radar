@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-04T19:23:50Z"
+      "retry_after": "2026-12-05T02:11:22Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3417,8 +3417,29 @@
       "summarized_at": "2026-12-04T18:24:03Z"
     },
     "3536a8cadcdfd28c92580b7a6129cceb3eb122d07b4da373375130a946e4f76f": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-04T09:52:47Z"
+      "title_zh": "英伟达 Sam Stanwyck：超智能、模拟与纠错突破加速量子时间线",
+      "summary": [
+        "英伟达量子产品总监 Sam Stanwyck 在 GTC 大会上阐述了加速构建量子硬件及减少应用资源的进展。",
+        "英伟达 Groq 3 LPX 系统与 GPU 正在推进量子纠错与解码，大幅提升吞吐量与逻辑保真度。",
+        "多方合作伙伴正利用英伟达加速计算与 AI 模型推进量子计算的自主校准和架构模拟。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Atom Computing",
+        "Infleqtion",
+        "Quantinuum",
+        "IBM",
+        "Fermilab",
+        "Jülich Supercomputing Centre"
+      ],
+      "topics": [
+        "量子计算",
+        "人工智能",
+        "加速计算",
+        "量子纠错"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T01:11:29Z"
     },
     "01df601e34740c0609b790948f6b36548e590fe94020c128b2401919b2885c4c": {
       "error": "AI提炼失败：模型 API HTTP 503",
@@ -3482,6 +3503,45 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-04T18:24:03Z"
+    },
+    "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721": {
+      "title_zh": "OpenAI 与加州达成协议，为加州公务员扩展 AI 访问权限",
+      "summary": [
+        "OpenAI for Government 与加州达成全新全州协议，为加州州和地方政府员工提供 AI 工具。",
+        "该合作旨在减少行政任务时间，提升公共服务效率，使近 4000 万加州居民受益。",
+        "符合条件的加州政府机构可使用 ChatGPT Enterprise，享受无每用户月度平台费及 50% 的使用折扣。"
+      ],
+      "company": [
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "政府合作",
+        "公共服务"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T01:11:29Z"
+    },
+    "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8": {
+      "title_zh": "Sierra 利用 Codex 在两天内完成了原需三个月的工作",
+      "summary": [
+        "Sierra 使用 Codex 构建并扩展了名为 Pinecone 的内部 AI 平台，用于处理员工日常工作。",
+        "在 Codex 的帮助下，团队仅用两周便完成了通常需要三个月的基于角色的访问控制（RBAC）重构。",
+        "该 overhaul 涵盖 80 个权限、大量代码修改以及自动化验证，实现了 100 多个 Pull Request 和 5 万行代码的产出。"
+      ],
+      "company": [
+        "Sierra",
+        "DIRECTV",
+        "Rocket Mortgage",
+        "Pinecone"
+      ],
+      "topics": [
+        "人工智能",
+        "软件开发",
+        "AI Agent"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T01:11:29Z"
     }
   },
   "quota": {
@@ -3505,10 +3565,11 @@
     "2026-12-01": 2,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-05": 1
   },
   "last_run": {
-    "time": "2026-12-04T18:24:03Z",
+    "time": "2026-12-05T01:11:29Z",
     "attempted": 3,
     "succeeded": 3
   }
