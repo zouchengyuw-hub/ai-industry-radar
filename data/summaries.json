@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-05T18:58:15Z"
+      "retry_after": "2026-12-06T00:57:50Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3588,8 +3588,22 @@
       "summarized_at": "2026-12-05T17:58:18Z"
     },
     "3a538bff38163b686dee4c7f86a3b6a040ec23e35ebacde4c0642eac7d7cef43": {
-      "error": "AI提炼失败：Expecting property name enclosed in double quotes: line 54 column 7 (char 1628)",
-      "retry_after": "2026-12-05T11:07:49Z"
+      "title_zh": "3 Gemini holiday trends — and prompts to try",
+      "summary": [
+        "分析了美国过去一个月的Gemini应用数据，总结出三大假日趋势：礼物采购、旅行规划和厨房食材替换。",
+        "在节日礼物方面，人们向Gemini咨询各类人群的礼物点子、预算以及特定对象的购买建议。",
+        "在旅行规划与厨房应对方面，用户利用Gemini规划路线行程并寻找食材缺失时的应急替代方案。"
+      ],
+      "company": [
+        "Google"
+      ],
+      "topics": [
+        "人工智能",
+        "假日趋势",
+        "Gemini应用"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T23:57:52Z"
     },
     "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c": {
       "title_zh": "OpenAI与Anthropic关于密码学最新进展的联合声明",
@@ -3609,6 +3623,43 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-05T17:58:18Z"
+    },
+    "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb": {
+      "title_zh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": [
+        "Intuit与OpenAI联合开发了NightFalcon，这是一个旨在保护复杂业务工作流安全的AI驱动安全审查系统。",
+        "NightFalcon结合了Intuit的应用业务上下文与OpenAI的开源网络能力，用于自动化调查和指导漏洞修复。",
+        "该系统能够识别授权漏洞、过度权限和缺失的认证，并在Intuit的内部使用中取得了87%的确认修复率。"
+      ],
+      "company": [
+        "Intuit",
+        "OpenAI"
+      ],
+      "topics": [
+        "网络安全",
+        "人工智能",
+        "工作流审查"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T23:57:52Z"
+    },
+    "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d": {
+      "title_zh": "How we measure alignment",
+      "summary": [
+        "OpenAI探讨了衡量模型对齐的三种主要方法：通过静态评估测量已知风险、了解生产环境中的行为以及使用AI代理进行对抗性对齐激发。",
+        "静态评估涵盖规避限制、误导用户、采取不当行动、未经授权的协调和违反行为要求等多种对齐失效情况。",
+        "通过结合生产环境观察、内部工作负载监控和对抗性审计，OpenAI不断提升对模型对齐风险的评估与管理能力。"
+      ],
+      "company": [
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "模型对齐",
+        "AI安全"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-05T23:57:52Z"
     }
   },
   "quota": {
@@ -3633,10 +3684,10 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
-    "2026-12-05": 3
+    "2026-12-05": 4
   },
   "last_run": {
-    "time": "2026-12-05T17:58:18Z",
+    "time": "2026-12-05T23:57:52Z",
     "attempted": 3,
     "succeeded": 3
   }
