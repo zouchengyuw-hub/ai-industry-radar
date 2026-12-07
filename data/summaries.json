@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-07T04:59:38Z"
+      "retry_after": "2026-12-07T16:01:48Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3916,6 +3916,109 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-07T03:59:41Z"
+    },
+    "a0301e55837439a5c8d3d5d3188a4ef3140decd1f98c81ff4c2de2e5cef18471": {
+      "title_zh": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "summary": [
+        "NVIDIA推出了开源的Aerial Sense产品组合，利用5G和未来的6G信号提取信息，在无需专用雷达硬件的情况下实现物体的检测、跟踪和定位。",
+        "多项行业合作正在推进AI-RAN（人工智能无线接入网）和物理AI的应用，例如Booz Allen试点共享AI-RAN基础设施，T-Mobile与Nokia利用NVIDIA技术进行体育馆停车场管理等。",
+        "NVIDIA与东北大学计划建立AI原生的6G超级计算测试床Colosseum 2.0，利用数字孪生技术将无线网络模拟时间缩短至两分钟以内。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Booz Allen",
+        "DeepSig",
+        "Unikie",
+        "Nokia",
+        "WNC",
+        "VIAVI",
+        "AEG",
+        "T-Mobile",
+        "Vaidio",
+        "Dell",
+        "Serve Robotics",
+        "Highway 9 Networks",
+        "Northeastern University"
+      ],
+      "topics": [
+        "Wireless Networks",
+        "Physical AI",
+        "5G / 6G",
+        "AI-RAN",
+        "Edge AI"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T15:02:00Z"
+    },
+    "b84e219ff43e3a585809fcd83715875b9b66ebf9c407a5581dcb97669163d2e6": {
+      "title_zh": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": [
+        "NVIDIA推出全新开源工具包GeoNeMo，旨在帮助开发者构建地理空间基础模型和智能体，加速从地面到轨道环境的卫星数据分析。",
+        "AWS、Esri、Cesium、Leidos、MITRE、NCSA和Planet Labs PBC等机构正积极探索将GeoNeMo与GPU加速工作流结合，应用于环境监测、基础设施规划和灾害响应。",
+        "由空间公司、研究人员和初创企业组成的更广泛生态系统正在利用NVIDIA技术（如Jetson边缘平台和Space Computing Platform）推进下一代轨道服务和遥感能力。"
+      ],
+      "company": [
+        "NVIDIA",
+        "AWS",
+        "Esri",
+        "Cesium",
+        "Bentley Systems",
+        "Leidos",
+        "MITRE",
+        "NCSA",
+        "Planet Labs PBC",
+        "University of Wisconsin-Madison",
+        "San José State University",
+        "University of Florida",
+        "Loft Orbital",
+        "Aethero",
+        "Clay",
+        "Overture Maps Foundation",
+        "Taylor Geospatial",
+        "Array Labs",
+        "Atomic Maps",
+        "FireScore.Ai",
+        "Globeholder AI",
+        "Legend AI",
+        "SAND",
+        "Wherobots"
+      ],
+      "topics": [
+        "Geospatial Intelligence",
+        "Satellite Data",
+        "Foundation Models",
+        "AI Agents",
+        "Space Computing"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T15:02:00Z"
+    },
+    "fe60ee37811638a261d101e91cad634cc1232691ff472b7bd2cf41a2538f7665": {
+      "title_zh": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "summary": [
+        "NVIDIA推出了全新的CUDA-X库cuPlasma，用于模拟等离子体对磁场和辐射的响应，以加速聚变能源研究的计算。",
+        "cuPlasma在2D等离子体模拟中可实现高达60倍的单GPU加速，并在处理包含22亿个计算单元的3D模拟时将计算时间从四个月缩短至四天多。",
+        "该工作是美国能源部“创世纪使命（Genesis Mission）”的一部分，NVIDIA正与多所国家实验室、太平洋聚变（Pacific Fusion）、普林斯顿等机构及大学合作推进核聚变技术与数字孪生研发。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Pacific Fusion",
+        "Inertia Enterprises",
+        "Lawrence Livermore National Laboratory",
+        "Savannah River National Laboratory",
+        "Princeton Plasma Physics Laboratory",
+        "Commonwealth Fusion Systems",
+        "MIT"
+      ],
+      "topics": [
+        "Nuclear Fusion",
+        "Clean Energy",
+        "High-Performance Computing",
+        "Plasma Simulation",
+        "Genesis Mission"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T15:02:00Z"
     }
   },
   "quota": {
@@ -3942,10 +4045,10 @@
     "2026-12-04": 2,
     "2026-12-05": 4,
     "2026-12-06": 3,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "last_run": {
-    "time": "2026-12-07T03:59:41Z",
+    "time": "2026-12-07T15:02:00Z",
     "attempted": 3,
     "succeeded": 3
   }
