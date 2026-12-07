@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-06T23:53:51Z"
+      "retry_after": "2026-12-07T04:59:38Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -3850,6 +3850,72 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-06T22:53:54Z"
+    },
+    "d0e9259108e0dd67377f30fe614f5c069cff5f6b136130e9e409a6398ad27159": {
+      "title_zh": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "summary": [
+        "NVIDIA 推出了 OpenShell 安全运行时软件，旨在为企业级智能体（Agents）提供基础设施控制和自定义权限管理。",
+        "OpenShell 已与 Anthropic 的自托管 Claude Managed Agents 集成，并获得了 CrowdStrike 等网络安全巨头的支持。",
+        "NVIDIA 还推出了 Groq 3 LPX 架构，可将智能体安全和安全模型的性能加速高达 20 倍。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Anthropic",
+        "CrowdStrike",
+        "Groq",
+        "Volvo"
+      ],
+      "topics": [
+        "人工智能",
+        "智能体安全",
+        "网络安全",
+        "企业基础设施"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T03:59:41Z"
+    },
+    "1f282b975e7eca9219ac209185cd92a40bdf7df4e0aef13f1d17543fee280c27": {
+      "title_zh": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+      "summary": [
+        "NVIDIA 宣布将于明年把 Vera Rubin 超级计算机送入轨道，并推出与 SpaceX 合作重新设计的 orbital computing 系统 NVIDIA Kyber Galaxy。",
+        "富士康将在其得克萨斯州休斯顿园区制造 NVIDIA DSX POD 容器，以加速超级智能基础设施的建设。",
+        "NVIDIA 推出了多项新技术，包括 Vera RTX PRO Server、Groq 3 LPX、空间计算平台以及用于聚变研究的 cuPlasma 库。"
+      ],
+      "company": [
+        "NVIDIA",
+        "SpaceX",
+        "Foxconn",
+        "Cerebras"
+      ],
+      "topics": [
+        "超级计算",
+        "轨道计算",
+        "数据中心",
+        "人工智能基础设施"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T03:59:41Z"
+    },
+    "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862": {
+      "title_zh": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": [
+        "OpenAI 与 AWS 扩大合作伙伴关系，在 Amazon Bedrock 上推出 Cyber 模型、AWS Marketplace 购买渠道以及联合工程支持。",
+        "面向符合条件的 AWS 客户提供最高 2500 万美元的 OpenAI 资助积分，用于在 Amazon Bedrock 上体验 Daybreak 模型。",
+        "推出联合工程项目以及 AWS AI Factories，将 OpenAI 模型引入客户自己的数据中心和本地环境中。"
+      ],
+      "company": [
+        "OpenAI",
+        "Amazon Web Services (AWS)",
+        "JPMorgan Chase"
+      ],
+      "topics": [
+        "云计算",
+        "人工智能",
+        "网络安全",
+        "企业合作"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-07T03:59:41Z"
     }
   },
   "quota": {
@@ -3875,10 +3941,11 @@
     "2026-12-03": 1,
     "2026-12-04": 2,
     "2026-12-05": 4,
-    "2026-12-06": 3
+    "2026-12-06": 3,
+    "2026-12-07": 1
   },
   "last_run": {
-    "time": "2026-12-06T22:53:54Z",
+    "time": "2026-12-07T03:59:41Z",
     "attempted": 3,
     "succeeded": 3
   }
