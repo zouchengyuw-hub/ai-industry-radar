@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-09T14:33:02Z"
+      "retry_after": "2026-12-10T05:32:09Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -4203,6 +4203,63 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-09T13:33:06Z"
+    },
+    "24af17d4f6e9c01a93768de2f766dffe2f702470502c86c81080a6b77566f408": {
+      "title_zh": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": [
+        "谷歌推出一项新试点计划，允许 Google AI Ultra 订阅者在特定的第三方编码工具和代理中使用其个人计划访问 Gemini 4 模型。",
+        "支持的应用包括 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi，试点将持续至 2027 年 1 月 9 日。",
+        "连接后可解锁四款 Gemini 4 相关模型（Neon、Carbon、Hydrogen 和 3.5 Flash-Lite），适用于不同的智能体工作流阶段。"
+      ],
+      "company": [
+        "Google",
+        "Vercel"
+      ],
+      "topics": [
+        "人工智能",
+        "软件开发",
+        "Gemini"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-10T04:32:11Z"
+    },
+    "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6": {
+      "title_zh": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": [
+        "OpenAI 与在线安全和暴力预防组织 Moonshot 合作，在 ChatGPT 中引入更早的干预措施，以防止与暴力相关的伤害。",
+        "新措施包括自动的聊天内警告、在引发安全担忧时终止对话、以及在持续存在风险时对账户进行 24 小时临时暂停访问。",
+        "初步评估表明，这些保护措施有助于更早地进行干预，并能减少用户发送带有潜在伤害风险信息的请求。"
+      ],
+      "company": [
+        "OpenAI",
+        "Moonshot"
+      ],
+      "topics": [
+        "人工智能安全",
+        "内容审核",
+        "暴力预防"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-10T04:32:11Z"
+    },
+    "68198ff7b36f869132ccad1a9555e61645ca71cf62d927c0e818e21cd95b3d9f": {
+      "title_zh": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": [
+        "Google Research 正在与南非总统府和斯泰伦博斯大学政策创新实验室合作，共同设计名为 Policy Compass 的早期人工智能政策研究助手。",
+        "通过为期两年的研究伙伴关系，双方在真实政策案例上展开合作，探索 policymakers 如何利用公共数据和经济影响评估来测试草案政策。",
+        "该项目内置了安全护栏，仅使用公共数据、提供可追溯来源，并确保所有最终决策仍由人类掌控。"
+      ],
+      "company": [
+        "Google",
+        "Stellenbosch University"
+      ],
+      "topics": [
+        "人工智能",
+        "政策研究",
+        "南非"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-10T04:32:11Z"
     }
   },
   "quota": {
@@ -4231,10 +4288,11 @@
     "2026-12-06": 3,
     "2026-12-07": 2,
     "2026-12-08": 2,
-    "2026-12-09": 2
+    "2026-12-09": 2,
+    "2026-12-10": 1
   },
   "last_run": {
-    "time": "2026-12-09T13:33:06Z",
+    "time": "2026-12-10T04:32:11Z",
     "attempted": 3,
     "succeeded": 3
   }
