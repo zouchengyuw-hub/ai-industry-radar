@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-14T00:17:22Z"
+      "retry_after": "2026-12-14T11:52:39Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -4573,16 +4573,89 @@
       "summarized_at": "2026-12-13T07:50:23Z"
     },
     "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-13T23:32:31Z"
+      "title_zh": "使用人工智能重建分子结构",
+      "summary": [
+        "推出了名为 CryoAnalysisBench 的基准测试，用于评估 GPT-6.2 Astra 在冷冻电镜（cryo-EM）分子结构研究中的应用能力。",
+        "实验表明，GPT-6.2 Astra 能够在无需依赖特定专业软件（如 RELION 或 Coot）的情况下，自主从原始显微镜数据中重建密度图并构建原子模型。",
+        "该基准测试包含100个涵盖不同分子复合体和工作流的任务，结果显示其性能接近或达到了专家的水准。"
+      ],
+      "company": [
+        "Ligo Biosciences"
+      ],
+      "topics": [
+        "人工通用智能 (AGI)",
+        "生命科学",
+        "冷冻电镜 (Cryo-EM)",
+        "分子结构重建",
+        "药物研发"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-14T10:52:43Z"
     },
     "a8722a209a0e9f01b5eaecc9f9bff2be27a16d3e2eec470d9e98482321b0ae20": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-13T23:32:31Z"
+      "title_zh": "英伟达与医疗领袖加速科研，推动患者迈向更好治疗方案",
+      "summary": [
+        "英伟达正在与 ARPA-H 合作，利用 NVIDIA Isaac for Healthcare 支持自动干预和机器人项目，以提供更近距离的中风等专业护理。",
+        "通过推出如 NVIDIA CodonFM 等开源模型及 BioNeMo、Nemotron 等工具，助力科学界设计和优化用于靶向治疗及个性化 RNA 药物的基因指令。",
+        "Verily Health、Danaher、Medra、Tecan、Xaira 和 Lila Sciences 等公司正借助英伟达的 AI 代理工具包、OpenShell 安全运行时以及 Cosmos 等模型，推动自动化实验室和物理 AI 的科研落地。"
+      ],
+      "company": [
+        "NVIDIA",
+        "ARPA-H",
+        "Therna Biosciences",
+        "Ansa Biotechnologies",
+        "Verily Health",
+        "Danaher",
+        "Medra",
+        "Tecan",
+        "Xaira",
+        "Lila Sciences"
+      ],
+      "topics": [
+        "人工智能 (AI)",
+        "生物医学研究",
+        "机器人与医疗自动化",
+        "药物发现",
+        "AI 代理 (AI Agents)"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-14T10:52:43Z"
     },
     "d180b694f5a096ddccb1cb5de0cb6f889ae77287b2df62f16d073f53d1f27ef9": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-13T23:32:31Z"
+      "title_zh": "从工厂车间到农田，机器人借助英伟达技术承担重体力活",
+      "summary": [
+        "英伟达推出了针对物理 AI 的全栈安全平台 NVIDIA Halos，结合 IGX Thor 工业级边缘 AI 平台，帮助开发者构建、验证并安全部署机器人。",
+        "工业自动化、建筑、农业和医疗健康领域的众多企业（如 Agility、Boston Dynamics、Figure、GrayMatter Robotics、Carbon Robotics、Caterpillar 等）正广泛采用英伟达的 Isaac Sim、Isaac Lab、Jetson 和 Cosmos 等技术进行仿真训练和实际部署。",
+        "新型机器人和自动化设备在农业除草、建筑施工、仓储物流及医院手术室中得到了广泛应用，有效提升了作业效率并降低了安全风险。"
+      ],
+      "company": [
+        "NVIDIA",
+        "Agility",
+        "Boston Dynamics",
+        "Figure",
+        "GrayMatter Robotics",
+        "LG Electronics",
+        "Skild AI",
+        "Windmill AI",
+        "SafeWorld",
+        "Carbon Robotics",
+        "Aigen",
+        "Bonsai Robotics",
+        "Burro",
+        "Caterpillar",
+        "Bedrock Robotics",
+        "Rovex",
+        "XRlabs"
+      ],
+      "topics": [
+        "物理 AI (Physical AI)",
+        "机器人学",
+        "工业自动化",
+        "农业技术",
+        "建筑与医疗机器人"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-14T10:52:43Z"
     }
   },
   "quota": {
@@ -4615,11 +4688,12 @@
     "2026-12-10": 2,
     "2026-12-11": 1,
     "2026-12-12": 2,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 1
   },
   "last_run": {
-    "time": "2026-12-13T23:17:31Z",
+    "time": "2026-12-14T10:52:43Z",
     "attempted": 3,
-    "succeeded": 0
+    "succeeded": 3
   }
 }
