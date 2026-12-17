@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-16T23:35:15Z"
+      "retry_after": "2026-12-17T03:49:59Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -4775,8 +4775,23 @@
       "summarized_at": "2026-12-16T03:45:34Z"
     },
     "472a13cd5b8ace52619ddef56bca7bb4c10159ed1d996028aae67ac8b618baa7": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-16T15:12:05Z"
+      "title_zh": "Google Flow 中更实用的创意代理",
+      "summary": [
+        "谷歌在 Google Flow 中推出了重新设计的强大代理，面向 Google AI Ultra 订阅者开启抢先体验。",
+        "该代理支持在连续的聊天线程中规划、生成、评分和编辑长达 60 秒的多镜头视频。",
+        "用户可以通过自然语言处理镜头规划、上下文 grounded、配音配乐、动态图形制作及多格式导出等创意工作流。"
+      ],
+      "company": [
+        "Google"
+      ],
+      "topics": [
+        "人工智能",
+        "视频生成",
+        "创意工具",
+        "Google Flow"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-17T02:50:03Z"
     },
     "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07": {
       "error": "AI提炼失败：模型 API HTTP 503",
@@ -4865,6 +4880,51 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-16T22:35:17Z"
+    },
+    "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9": {
+      "title_zh": "利用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的边界",
+      "summary": [
+        "谷歌推出了 Gemini Live 1 和 Gemini Live Duplex 1，提供更自然、实时的音频和视频对话体验。",
+        "Gemini Live Duplex 1 是首个全双工模型，支持同时看、听、说，并在性能评测中表现优异。",
+        "Gemini Live 1 专注于大规模生产级语音代理，提升了多语言任务完成率与语音质量。"
+      ],
+      "company": [
+        "Google",
+        "Agora",
+        "Fishjam",
+        "LiveKit",
+        "Pipecat",
+        "Stream Agents",
+        "Vercel"
+      ],
+      "topics": [
+        "人工智能",
+        "语音对话模型",
+        "全双工音视频",
+        "Gemini Live"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-17T02:50:03Z"
+    },
+    "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360": {
+      "title_zh": "Brex 如何测试 Daybreak 以加速安全审查",
+      "summary": [
+        "Brex 的信任主管 Eileen Filmus 选择应用安全领域作为测试 OpenAI 网络安全工具 Daybreak 的首要场景。",
+        "Daybreak 帮助减少了误报，让经验丰富的工程师能够投入到更复杂的安全调查中。",
+        "Brex 采用“AI 提出建议，人类做出决定”的模式来捕获和修复安全漏洞。"
+      ],
+      "company": [
+        "Brex",
+        "OpenAI"
+      ],
+      "topics": [
+        "网络安全",
+        "应用安全",
+        "人工智能",
+        "代码审查"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-17T02:50:03Z"
     }
   },
   "quota": {
@@ -4900,10 +4960,11 @@
     "2026-12-13": 2,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-17": 1
   },
   "last_run": {
-    "time": "2026-12-16T22:35:17Z",
+    "time": "2026-12-17T02:50:03Z",
     "attempted": 3,
     "succeeded": 3
   }
