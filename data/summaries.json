@@ -2625,7 +2625,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-20T06:05:51Z"
+      "retry_after": "2026-12-20T11:49:55Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -5796,6 +5796,62 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-20T05:05:53Z"
+    },
+    "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1": {
+      "title_zh": "Netomi unlocks the agentic web for the enterprise",
+      "summary": [
+        "Netomi 推出了 Agentic Digital Experience (ADX) Studio，利用 OpenAI 的前沿智能技术重塑企业的数字世界与客户体验。",
+        "该系统通过流式 AI 架构、图结构数字世界模型和预先推理等技术突破，能够实时响应客户行为并在多重商业目标间进行优化。",
+        "ADX Studio 结合了 GPT-Live 等功能，旨在为全球企业提供在网络延迟和成本限制下实现智能体网络（agentic web）的蓝图。"
+      ],
+      "company": [
+        "Netomi",
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "企业服务",
+        "数字体验"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-20T10:50:02Z"
+    },
+    "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1": {
+      "title_zh": "People must remain in control of the future",
+      "summary": [
+        "文章强调人工智能应最大程度地赋能人类，并确保人类始终掌握对未来的控制权。",
+        "提出商业、国家和人类三个维度的发展视角，呼吁各大前沿实验室在竞争的同时共同建立行业安全标准。",
+        "建议围绕模型的可监控性和能力阈值设立演进限制及安全护栏，宁可不构建超级智能，也绝不放弃人类对未来的控制。"
+      ],
+      "company": [
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能安全",
+        "超级智能",
+        "行业标准"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-20T10:50:02Z"
+    },
+    "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3": {
+      "title_zh": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": [
+        "底特律的 Smart Biz iT 利用 ChatGPT 及其 dots 功能开发了名为 SecuriNav 的网络安全教练产品，帮助小型企业制定优先级安全计划。",
+        "创始人 Shawn Thornton 使用名为 Alfred 的 dot 作为参谋长，来管理日常客户工作、追踪任务并协调产品开发。",
+        "Smart Biz iT 的使命是将强大的网络安全推向更多缺乏专属安全团队的中小型企业。"
+      ],
+      "company": [
+        "Smart Biz iT",
+        "ChatGPT"
+      ],
+      "topics": [
+        "网络安全",
+        "人工智能助手",
+        "中小企业"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-20T10:50:02Z"
     }
   },
   "quota": {
@@ -5835,10 +5891,10 @@
     "2026-12-17": 5,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 2
+    "2026-12-20": 3
   },
   "last_run": {
-    "time": "2026-12-20T05:05:53Z",
+    "time": "2026-12-20T10:50:02Z",
     "attempted": 3,
     "succeeded": 3
   }
