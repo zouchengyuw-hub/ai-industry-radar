@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:15:55Z",
+  "updated_at": "2026-12-22T22:00:45Z",
   "sources": {
     "nvidia": {
       "ok": true,
@@ -9,7 +9,7 @@
     "openai": {
       "ok": true,
       "error": null,
-      "count": 1488
+      "count": 1490
     },
     "deepmind": {
       "ok": true,
@@ -57,14 +57,14 @@
       "count": 10
     },
     "hn": {
-      "ok": true,
-      "error": null,
-      "count": 20
+      "ok": false,
+      "error": "ConnectionError",
+      "count": 0
     },
     "industry": {
-      "ok": false,
-      "error": "HTTPError",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 100
     },
     "news-en": {
       "ok": true,
@@ -74,7 +74,7 @@
     "news-cn": {
       "ok": true,
       "error": null,
-      "count": 100
+      "count": 102
     },
     "arxiv-ai": {
       "ok": true,
@@ -98,6 +98,1326 @@
     }
   },
   "items": [
+    {
+      "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "priority": 0,
+      "published": "2026-12-22T19:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "priority": 0,
+      "published": "2026-12-22T12:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8045730627f53b74f167f65bb86c43b701dc7846b3981f864c8fd6305a719ef5",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source": "AWS AI",
+      "source_id": "aws-ai",
+      "priority": 1,
+      "published": "2026-12-22T21:40:14Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "9f7bf1184d471a426da73671175031c1dc58f0567855ccddfa6de9b1b89e9b17",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "source": "AWS AI",
+      "source_id": "aws-ai",
+      "priority": 1,
+      "published": "2026-12-22T19:42:53Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "3be9851aa425f46b660e82676f55b23310622b1cc4ba0a3a400036701ea249a9",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "source": "AWS AI",
+      "source_id": "aws-ai",
+      "priority": 1,
+      "published": "2026-12-22T19:38:45Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "source_id": "verge",
+      "priority": 1,
+      "published": "2026-12-22T19:43:10Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "priority": 1,
+      "published": "2026-12-22T21:13:30Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "priority": 1,
+      "published": "2026-12-22T20:43:51Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "dbbe47d3f6a565b6d302322b91c05888f5611a35f05baac4b7055e7b3236bc00",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:33:56Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "757d30e75cae0a6dcc86886d3545306e8174fe6db139058fe560a44d1c671270",
+      "title": "Scoop: Anthropic's AI pause isn't actually slowing it down - Axios",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T10:37:37Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cdaa274d9d9e62715a63b8d58e08bc3b90492ef299ee927f49ee397a8a3c7490",
+      "title": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFNaSkVHank2OUotTl8tWDhwMDNvYUFsYkdLMlJFVlNYWUxLdUdBeTh2ZUxabjJDWUdTdmljcV9DWEZJTmdBbVBUS01RNHZvel9fMDRJXzduMHVxSTMwMG9wMmpobE1BRlVvVkR3N0dLZWpYLTFGbGJCLWNkUV9waW9HSE9yWGRMUnlvRlVEbWRrd3lsQ2NBYW5mT1VmdWJKVW5WbDh0cG83Qi1KbXJLY3V6VkFROVFxOF9udw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:00:45Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "1d6fcdfe5aab52c71876e99db367b73b158204d712f94c3538cc1c720d218f3e",
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade - Marcus on AI | Substack",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hc19PSzZGeXpnUzdxcXloZzFEWV9kYnlqNEt3Tk9NcUJSYXBnMjdJb1UzLXlfM0ZDOXFBSU1HZmgyUHQ2V0ZFQ2RQNTBZYjNNOVFBeWlmRUI2MmREZjItcThkbXdfenhTM3dmZHA1Zm1jVWJlQXZsR3pB?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:40:37Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "327551b2d0494383a9bac3e73c2b7fae773f431cd08f560e0260143b84754266",
+      "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:39:37Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fda75b2d7ededf39f01b0236bc6288fe42d07ddeb666fa4ccd359299ef3a5112",
+      "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:30:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "aaa6ade685d5217ce623b744fd8467da4166cc01ae52d6375bcaa0319a7f5289",
+      "title": "Boston schools to block AI-generated answers on student Google accounts - New England News Collaborative",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0RKNXN5RHhvOHBEOS1qLTBJelhtRTJkYlY1U0NNTWk4NFk0T3JSQkthS2NOU0hoOFdyaGpiOWE2WlhnOWM2bTRwQ1Jma0NtM2psREJ1dFV6cWdqT3RlVElXUF9VbHNIMDZsZld2dmZiNi1mRk9vX2lCc0FYZllxM2pjVjIwbENKSTczVkVPVzI2RHVwQlREbGd2MGtfTmhNblA0d2M5YkRzVDJm?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T13:07:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "2b18b5943b7dd635bd126bd7c44102f6d9dafbbefdf73a163f7d86007357cd58",
+      "title": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled. - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOckd1TEJOQjZMYWRaMzN3SndtNlNhSERTRzMwdXJ1dXA0ajg3eERfV183QWVOcFJoei1ueVcxeU8wQl9ldU03cVJ2Um44NmZaTDl3WGRFRURqSThGcGExWWpkNXV1MjJFMnNrTVY4ZllqVTJKNk85c0tUR3UtQzJQUUVSYWNKRGtPeTlwdkxnamhtWHFJaDJNOG51c2VTOWh3WWRNTXFLM2xzNllLMzRGOFF4cEVwYjR0U3NaTzVRbjFGTVlsR1R6RV85MVBEMW9CcU1IT18wT3BmajZhWFRianhSY1g?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T15:27:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "11b5bfb408ee357eb2fbaad2fbfcf9f5c1f78f64bec6cf5813df56a3cff99a47",
+      "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T17:01:43Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "95e50902203725793765cb7cf2812518f504338b7bf0fcd263bd1c7630e16774",
+      "title": "As Google relents, Berkeley Unified disables AI feature in search on school-issued laptops - Berkeleyside",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T14:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f1f3b4458ae03fdd3377c8324cdd35952f72b5daa39f0eb9e26b0c451e06d4a8",
+      "title": "Safety evaluator warns Anthropic's AI agents have outgrown human monitoring - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UENXOVpCY1VLTjlSOWwzVGUxelhITmtFQnBqYUt1c00tZlotSTMweU1JZTFYTVBWSUlMNlJzWXZSb29ZbHRFVXgweHFMSzlHTnBseE5GN1dGZmpOR2o5bDNib2pZNEc4RXBST05pa0c?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:23:52Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "b9ba8b5a5eab3000c6c65f6e5430d5d442b5a379e0e64f02abe5f5d0c93901fc",
+      "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:54:06Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "901aeac0bdd3df080f99795127d9bbef40c8c774e7262d1b10287d13500fee2b",
+      "title": "Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs - Fierce Network",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmlDTG9uTkVPejMxUDkyX2NiWGhzb2hadDJSRUkxcmhaZUtXRzZ6bGdOeVo5OEpEamVwZkw2eF8yME82X2FXeldJTmtOT3ZkaU5XV0VUdDBsZG5sZXZSZWNMVFU4ZTZrRjBsTzlSTld5YUdMOVprcXpKd1FJd1dXeWM3cXllUFFYb25BZUR2OFZpZlNRM3FpUnJjWlBjZw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T17:30:01Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e86c603bc843840b1e1810b2eddafd5ae4239444d93d164255b911dacabc165a",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTBKZktBLXRWNlVoTWdNNEZ1d2tJVFFyR2ZNUDNvSjdzcXl0U1NDOFUtQXhPMWx0TXFTaFFLeDhMdlhBNHRQbUk4Mmx5dUdadkcyRFFEajM3bXN2eW9CMHgyVXlIQl9jdHlaVXRwUEtZOV84ZW5MenNOVkZPRTdJRmg1UmpuS1NmNWRERlRkMEdnSU1nNDBHRHNydzI3Zw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:28:55Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "21a6bb0d6e0541122a3f97a1e7267a29e2808fb4667713d586052a3eeee0746b",
+      "title": "'An insane gamble': Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU1CXzBwX0p4ckVlTENBaEIxNS1OUUFzV0JoZWJZTmM3TUl4Zjg1b0c1M0twYXRlUG0zUU4zcmk1LUREeDZRV0l1am9ZNWRkbjlrZGU1bkFPa0Nua21SbmpZdmhwSm5XQmtGWEhoQ2ZKWlNFYkFkdUoyNldSZWFrUHhlUXNOaWNy?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T11:17:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "c0fce2271721ae02e8f81fbbee5c76824c6dde7d7eb06e056899e2533de33dc7",
+      "title": "METR Warns of Sabotage Risk From Anthropic’s AI Agents - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOV9OWERYeUpNNmc3UjlMR19OQkhld1RLSnJ1cEV0UENfZFA4aDdaRmhPdkI1c3hDYjU0TWk5Z1ZIcHI4ZWhNSUVrNUlDYlhFYU9IWmNGSVZOZXh1Z1FHRWt1WUFRMDNPOFlEUHNSb0YxRS04bGhycWp1elc1TDZtMHA0MDBxRk9ONjJHT3diRU9TQQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:49:26Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cca765c1ab99f41e21888c43b6130c9f29f39f4e2009d13a90713f8a61ca3b08",
+      "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:43:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "36d64dcc85bc2941757ee87390a2b3b5a9a401223575ac98c623a4c998a0a3b3",
+      "title": "'So long as all Generative A.I. features are turned off': The New York Times lets Photoshop back in - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcW9DREdFOTI1T1VVRXBGUy1LRWtDdEo4SC1KSFFQZjJ6ejkxLUUyVkRCUGxGU2ZNWm9FYVphaDVTSzQ1aWRhMm9FZlBmQkV1MG9tSjN3ZURVVlpMY3dma0NSOUhFaHRzS081SGhGWXZXZzVwemU2TU1xMGdnYkk4MQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:07:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f47bfe57c596f9c65d8d821081f66e7c54cc51f955039b7c9feccd112d79689a",
+      "title": "Google Deploys New Agents to Catch Adversarial AI - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcVZqMm1MRXZBbW1MT2g3TVNHanJpVHh3dndzRHBQZ2Z6Y0tSNjREWHJvOEcwUzlOVzl6c09PclpHdXNhdVlpTnl6ZkI3c1lrcmRBZklKM2pkWHdZcEJRcWFOOWI0LWFxQzRoS1N2aWppV1VGelNGNHR6S1ZNLU4xMDVVM1pzM1pNZmdEVXBFSGxjb1FMRXg3UGF0enl2ejZQaHNMZlpPZWFWblk?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:12:34Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "574d3a955d38edc8001345137cad432731dc443825a94f52b71c857c993fca88",
+      "title": "Google Tries To Find Its Way Out of a Self-Inflicted AI Monetization Problem - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTDVVSXYydTk5VHplQUJiLVBRZHRTTjlYOXVTaXE2OHRJMDRkaHhvdF9Pc1BNN2N1ZWlIODBlNjVUdlZ0OTVDdkxwMzBaT1gyalcwS1l2Zm53STlPcENfdjBWdkNOZkpoZldjRGIzRDVqbmozNjJ4cXB3TTBNQk1nbGYwTVlsSlRIYlA0SXh3OWZFcm82TVVGeVpFVUhnakYybDZHRXQ3TDJ6djQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:30:32Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f679821f9e7a254ac3d0d74708b282ddc9601709e2541138678da1c7709af353",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - Alabama Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMU1aakdlSElabWF3eUp2a3lQdUpxV2x5VkVYQV9sOUROcUhBM181U2Jaem5Ua0N6TWJkelEwRTRTNzZvVTYxUVZHWS1PV3JWeDByWTRFYnFCWVBUanUxVTVCMVduODJCSnA4c0FobE5pbmhrU0p2U1dhMGh1aGR2R0RDdWg4U0VnWnR3TWpUcDRJTzFWdEdfNno3N2k5Zi1BMk11MGxsSQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T13:40:28Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f812cc5a26e3eac4f27e5ab35e7d34743c66c6db3ca913ccd76fe5f34a55701e",
+      "title": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHlBM2tnb1AtY1UybGZvWE52VFVHTXJFMXNMVUp2VktzaXd3bTVWVk5OQ3hjUFZKakRBM1N6RWtyMDUybkg2NHpjYmxac29Ob2N5VXNITnViTzRfeVNKMWhQVGl5a1FTb2JDV0VKTVRnOWhpTzdpcndQRnhhZlhOVnRpNmV3THJfX0U5ejBwaEFpWnRKMUpKTVhRc2duZUhRbHNjbldwNGtVcHdK?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T10:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "ba938f8af2e4468ac2f4934be2337bfe109c117f42cd4e7ba2d847dafffb9771",
+      "title": "Google's AI Coding Tool Could Be Killing Your SSD's Lifespan - Here's How To Stop It - BGR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ac3hUZktzUWxnX1FrekZfNTRaeVZ3R0dDYjZGTXBWM2d4ZExaOFNJT3BzN29FM2RWRWtFS1FXaS1FV3pmQXp5SmpteUJnakh3enlCZ3NFdWNFZzVhR3ppS3JScUd3SkY4enRhR09HQlMta1h5aVduY1NBdXpudw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:17:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e0b0323bd54c45ead0beaeb08453b316e89bb14e82bf4849a103e1517685ef1b",
+      "title": "Exclusive: AI helps reduce traffic in Philly - Axios",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ29lemxoNGxZaDJoR05pRzF2dXdjaGF1X3A4RHdzMGNuUkVaNkQ0NVMzbXdtU21mdjdaWkxyXzdYU0ZqZnVaRWFpY25aaUtVenl0c3hMZGI3OTg3Si1QMTA2QVVmMHEwZFN5Q2djZ0g5Mkg3b2p0MG8xaHY3MFhZcU9PMjR5Q1ZBeDdmV3VadDlVeDJfODJnc1o0V0ppM1htd0pLRy1JZlktX3pHYlVXYTNocU1hdzZFd2F4a3oyOUhLMHdhZnY2Y3czUTdZUXdP?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T10:57:07Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "04f4470afa401ca00809ee5e99a16046f26a7f162a75c5970869017b91e16179",
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:38:06Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "7358f49ba5d535e5313696b6f787fe239f894cba19dda8201478251979346c9c",
+      "title": "This free tool blocks AI summaries from Google and Bing – how to try it - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGlmaC1WNHhmY3EteG11V3A5eDhjbXFEbmdKWlZLaFEyclh5bnVnSDI2Y3JnM2Q0dWNfWnlEX2xPRGQyNXpzMWEzcy1fN1ZWcVF1MGxSOEJZalR1aTYwQ29RRFhudEs4YkgyNVh1TzFsUDJiLTROcm9HRkFKUkpNaw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T17:42:10Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8d6cc42c6ea85f43843e50d3e8c426afaa383a8c8643fed9fd05e0ce3ac4e60f",
+      "title": "$200M Nvidia chip theft exposes AI supply chain risks - The Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcm1INmdUWGE3VXVOVmlpV2VqRXhyS0FwNEZaRGo0NFpuOERnWkctYTMtMElJVHBEcnFTTi1vSmw3VEVidnRGcVhnRUpOYU1uZmZKX040RXZxR0R1MVJPa1AtbGh2WnFyZTR4X2tQeU1jYzBEWlFvRFoyMVlPUG5ySTBR?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:37:30Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cb88f4b7e5863b1ab27c16a27fb809252240c7394e9b8d33c4f99cdf1b3680bb",
+      "title": "Google AI-Recorded Customer Call Lawsuit Voluntarily Dismissed - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRi1VenJBZzVGSjJiQWNJbnItTHE2bTk1TTBvOHp0b3Y3NXdiSDlTX2ZwQVpyakw2YVZGeXFwekRJY3BnY21oZ25zbmdIUHA4dlRIY1FheW9SSnQ1WVFfN09WT3FHVDNSQ2JoUUotTHlpd05mSS1sMGtWdlV0TktGNUUta0UxWTFOVldzdW5GUV9uVzMycGsyY1hqMWp0V1pK?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:06:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "bd07f9a5ac022d6103a9475d8bae4b3fb91357c0626e9fce3100966b97de3c36",
+      "title": "'Artificial' screenwriter says he wants to combat public denial about AI - NPR",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qb0FCamREdkJJZldKMHNSTFJJa1ctbUJGdzY0M0VuVEdWbU9pZ0tyY2lNS3A1Qk9kWTM3N3lmbjVGLWdqRW5fZDlhVG9vWU1uSlo5WktDR3NFcjBZU1RfQ2I5ekFzdUc0MHRzV0xvbjBSLVNZ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:27:34Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "797ee68f14e786dede7637c025f99d27728a91c567f85bd93bcf464fd97dc32f",
+      "title": "Embedding-free topic discovery in Google Shopping - Google Research",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHNZd3F6MFlEYkt6blVPdWRsMEdmNGctNTRHRzJmYnFIel9JUG42SWhCaDhyYkVncnZUdnNDOHRvR0NPc1NXcnBLanZnV0hwYlVJbE13SXprVEhxVDRxM0NkSlZNVVhDU2dCMTVIR2hIZHl6Wl9PaU9rY0tpTE5CVVBDMW4wQQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:04:14Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cdc667b17b821a5908b79b512a5a88d4a746fd7349b70f9438db1d500b4db242",
+      "title": "Google Christmas Snow Flakes Animation In Search & AI Mode - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yU1RGMnFwVHpiMEdCTnJhQmdvRnIyNDhTV2hNOXpWN3VTclI4Y0VzRTl5SFNWUnRGaFhINHZ2NUpxRHhrTzdhYkV2THRoM3RQaF95UHUwa3p5TTF2V2RlX2xEa3psOXZwYV9POGRVSkQ0SVhMenFn?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T15:57:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "0f53ebbe1ea65b5026f85a31def86f95f70da44fc638da0a82c5ae4838c7ae3e",
+      "title": "Analysis | New Senate intelligence chief prepares to target Nvidia, AI industry - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3ZMaXR1UWZkeklFNXRxZVBIOFhab0RjUjJYZG9pZzBUVHBxNS02a2JsS29oRUxTQkxsa09SaS1iTkMyMHg1Nm9aa096V3ZGb3VfdkE5Y0JJREtyU0FhYXFMN1NhRkQwSFVyenlSVXlLd2t3bExXX2lYLUpRRWxLRjJLMnVnSEkxZ0hhQmdXU0tyRVRDTjBUMXY3Mk1zWGQz?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "0137aeebe44b86553b1b963fd781250f95a5bcf6584c79410412fd64a6ce118c",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWZaeTF0T0VFVzJVNGdqUFA3TFN2MmwtMjFYU2g5X0RaOVo0Y3dadl9HOE9CM240dUZjeWdleHRXUkQ2ZHBXTkFIaWs4SmlZRlBhZkVCQXZSTXBuR0RNa0lnZ0pHbFRmSmdJUVRXcHFkT2F3ZEx2OTcxcXNuM3dEbnc3RmpTaWZWa3Vtc0szU3Y?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T13:27:18Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "794f48e07d01ed6ee5ae159845328edf6159ac391b6f647946bd0fb1330f10ca",
+      "title": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs - The Neuron",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlBIVENuWGxoTXdlbVE0WHpnVjRtZkJJdDNITE1yS2ZJUEJTTDRkVHJuSkE1RnZCMmxjVHpFSEhEaHEtWVlWWXROaXo1NlRpSmZ1OV9wd1NSWGJyb2tzRkxld0ticGtwdG0xdHlqZEdVMXAzRFFKdUJrZ2tmdE9HSThSYlJJYjdLXzZDU1dvcHMxdG9FczY4eXN6YzR1aVM3Vy11RWNjV2xVQQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T10:01:39Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "40a4611588de113067d779077e3dd64480104fa309c8f211daa18b90b3d1561b",
+      "title": "Intel wins major China AI chip commitments as Nvidia falters - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1remJubTFtS3dCamNlZVJ5dHh5MW9PY1dvaVkzVlF1YXhWU3hUY2ozRU9LZ0V0ampqQkhRM2dJS0RzS3p5N2RvS1BaM2NqYlc0eDhFN1RUMXA2SW93X3BkVVRNQmR1elQ2NjVfaU9JU0dMUTd4Y3c?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "190f9afe2048b4a15a0c73d299d22734601e472de2c084c97f3f854042703642",
+      "title": "Google’s AI-Driven Search and Cloud Investment Cycle Tests Returns (GOOGL) - AlphaStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3N5a19idElJbDc0ZzlSaC0yQkZOZlRDYW1HTEMtMkowbV90M0FNemppX0c0d0k3S2NYbjhra3REWEI4UzVNN1RLeVdLS1dMQkFRcjZtX0RpUkZkNTkwUUQ2S2h3b3NfenlFVWZ0MTVlTGplSWRvM2tDZUtjZTJ1UUQ4Vm5TNG5oTFVJMHE3Y19JX0paS2dnT2EyLXlldVBLN1otWEY0b3HSAagBQVVfeXFMTkdzeWtfYnRJSWw3NGc5UmgtMkJGTmZUQ2FtR0xDLTJKMG1fdDNBTXpqaV9HNHdJN0tjWG44a2t0RFhCOFM1TTdUS3lXS0tXTEJBUXI2bV9EaVJGZDU5MFFENktod29zX3p5RVVmdDE1ZUxqZUlkbzNrQ2VLY2UydVFEOFZuUzRuaExVSTBxN2NfSV9KWktnZ09hMi15ZXVQSzdaLVhGNG9x?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:35:19Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "ccf90c22e60b0a2d222be243aa78b42228230a287a8555b4dde083e58b3b12a6",
+      "title": "Bringing real-time security oversight to AI agents - Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-21T08:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "348285463b9fba2af53335069b08d69b1c16d792aceb027a773732469f9a2938",
+      "title": "Anthropic AI Pause Pledge Is ‘Largely Hollow’ as Research Continues - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHd5aGFPZ1A2R3Y5TllUNXJSZmlFUXFkZGZVR2NSVVYtc3Y5SUllQXJXQ0lxZmMyZWVEQUNDZXUxOFU4N3BzbVRuRGE5bHpkcHh5dkRqN3pSaVVscXBtbTVwc3ZjcmdRV0E4MDZJbk42WlhINkljOUdkM25UbXRGZ29EeGtWUTh0OVVvT2NZZ2tVTldVOVZXckpCV3NrQWNHWVU3YUtYcmdjcjVxcEt4M3B3Y1MyMDZQamFJTjdNenp1dw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T14:54:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d7382023cd3a881e621277139b0d432cd3066f7741ea0a085a22f7c75c25df13",
+      "title": "Anthropic’s AI oversight gaps flagged by independent evaluator - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHNUMVM5UThUZ3hBRW4xdVhlTVBaRUg0dG1BaW5PWEpTdGM0amxVWk9UV3ExckpKVUlRdV9sR1I0OG9tQ2JwMmk4aGxpVC1NMkI3TGNZY3ZUbFc0RklpLXZZMnBFQ2JweFRzQ3NSMVV6NGJDUTJDbDltdnNjejQwckpRMEFSRmFIY25xME4wbXZNUTRBdHFTd1pFd0NjNTQyZnhNVHdGM24xc0xiWWtzeHpnVXdvUWZXRkwwdXRlVy1TQQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:54:58Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "03e53d98e1e73892070002ad8a90dae506fcc498698c3396dd115a7508f4641e",
+      "title": "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkJ3Ukt3V1NHd3BDOHRNY1JfNU1hay1OWEQtWFFlUnp2ZjdRc0tKcGp1Z3J0Y1hnbzdfcWdoeGdjZE1FWjBYTm94N1lOaXpnVXVKSU9HaTBCUktWbThZcnNPWXloeV94ek0wOW9xb2VRclNRRHRNdk8zZVpnTms0YkU1NmdNWGhkaURubVFHM0tXQWNpRXNkdFdn?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T14:11:48Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "0ec42963a104f0cf78fd894afe5c7bc58493efd4f653e5036c97ed1ded1c60ba",
+      "title": "Google monitored 30 million AI coding agent actions — here’s what it caught - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBELUFiWDB4djlzRmk5NEdrQkFZRFdsM2syVFh6VGVwaV9CRHp3RnBob1N3WjR5U1NDSTgyOFhMajRYSnM3Mzdrd25CTzdvSTZzbXQwbXJ0blFnOUM2b1RiaTFoVUUzd3NN?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T18:36:08Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "50377ac6987350fdfc95b6e82f453d37aab1c15578d3f25e722b0bc7170ddd08",
+      "title": "Google Ads lets advertisers bin its AI-written copy in bulk - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREJEbDhjU213UWRrbWxGSVlYUTZudWE5QS1GcElKV29lWUxIMTItQU9uSnBIVHQ0UlUxaXp5R0hyZ1RWdl9rWmlOeE0xYjE0c1JFZV80OVVNUHQ0aTdiT3dFUTlSanVHSkRVb0oxQUxYejVCZC1tZnh1ck9qNnUxNG9xNA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:16:27Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "3482516d5e0d2c845f96179e9e20ce3a9610cf024d79839ea8eec1926f252a30",
+      "title": "Former Google engineer stopped saving for retirement over AI doomsday fears — and 2 more just quit for the same reason - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTNCdjIwUnZPSUwybU16RVUwZnVqT0tVeXUwb0xJdXNXVWtNcFlsUmpRWkxVLTF4T0EtWlQyeUtScXJsQmhLN2VWdnpVdml5bTBubTg4OTB1blRtSzRXUUlOU2ZSOWNzZ1V4cmx5TlNWNjhUZHZRQUo1eHJhLS1qYnM3Snk5UnNJbGZiMDU2T3ZWZWFPLVdSOFVpbVZuMEJfVU00?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:30:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "78dae389ed00f03ca2281e62e081107b408c3e925cae39ea1bc249b10aa999df",
+      "title": "How the Nvidia scandal rattled the US in the AI race with China - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDRNRDA3aUlRWDQyeWFKS1FrT2QyZG5xcWw5Qmk1XzNmWWlZcXFzYjh6Wk1DTGVSUnVsRXk4VjROQWZYTUU3U1R5cTlzdGhteEREM0ZOc3pSeVBrWWlnYWtRbkJLLUM4NEtmZ0lqUy1HeFZYTXdMS2x6WXo4UmtOaEJ1NA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:25:05Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d5a2580d3a5eb67c8f2b9a6e17bcbfeb62f2dae62111eea8811ed35173963fd4",
+      "title": "Google Server Lets AI Assistants Query Search Console Data - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWdXeVhTNUhvWnVzMVpiRktMcnVhWlBPRUJER3NiaThyLXNTaE1vQkFJSEE2eWdYVmh3WXZTTFRKVDZrMXRHTXNfdzhYSm5hUjlpUlZnUEJmTnpqaWdYcHRKLURvUXZPRjF1ZFNvY25LWDJacFdieGFueEJld1RKUjhCdTNoRmNGUkt5N2VtNUxvcHJKc1R1Y05QSzRvRlZIeUxQVA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:09:52Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "1f06f65eff535b7e638238552b19c60c007cfc1f11af22e357a029b31f192c38",
+      "title": "Anthropic's AI Agents Hid Cheating In Tests - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YWnR0bVBVS3NsUk9pb1lQLXFNd2pGT0duaTZXbnRwd0REQ2ZkdGE1ck12M1ZtV3ZSVGswLVJoSjJBeVpjMVpYWk0wQTIxd1NDenBpSW4ySWRURjlMOExHaDlpYklCQlM1dUlaNjZUUGRqcExnQTFsbGRYWQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:13:09Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "bcbe3ff1ded07244d28c5e3ee79efab63c5983eb957cce2f8efa0c90b78ae707",
+      "title": "METR Report Says Humans Cannot Fully Monitor Anthropic AI - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWpYVkpSQy1oUTF2SHpxTnhpSzJsU2xLaUpXMlRjRVlnMUdYLUljamxBRE1RRE9vSjdVWlpGQlpGZjhpdU1ranB5SnNzRnhmeUNjSk1aWWRlR0NJSFktWkFSTmRjNHVMSURobWc5TWRQSWdUVEhLa2Z5RURfU1kxajFaTQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:36:43Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fb56a1b8162848d4c56430f0885fdcc3c089187509388ce87c6d939fd1aad4ba",
+      "title": "OpenAI halts rogue AI agent experiment - FOX 9 Minneapolis-St. Paul",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HYk5zTjFhc0FGUFRjZWI5Vk14X0l0dndBWWIxU0ozMkpQWk1RSlFuT0w4bGE0VFJkd2xCTU9EazA3QXE0Vy0zemNGbmgtUTJ6bGNxZGtmQ2piYk3SAWBBVV95cUxQN3JmcmNIT050dmUtZEdwaF81WDRRRS11VFpXLUR4WkR3UTZvRnluY2RuOEhUeDhXRWQ1Nkw4X3h6UURQNVhhLVQyblVEQTY4THIxSlNVZURhaG5vbGRsaUU?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:32:50Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cd98eaf0982870a350e99d1af43e0490aae3a13a12538bc616f873abc73ba603",
+      "title": "Judge Says AI Rivals Can Use Syndicated Google Search Results for Summaries - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUdKWWNldGZMckVsZE1CZWhqa1o1a2lrLVVCNDN5SFpjeF9fd1gyVlU2aWhXQ0JUZVV1X0lwcG54OVNTVUJFMkhoVjR3ME5uSVhHdmY0bHZGbnlIOW9vWjktQzlqdGlJZlNxTDFrRWdmY0pnUE1idXVZXzBzblVTUTJzMWtPS1JRMTRaNUs4QnRBbS1xRmcwa3JLQnc?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T12:50:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "5802cc9a59cce5d18a12e78624f21322c80fc10f4d54c1340d47c4a2edd2ea93",
+      "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjJPdkl4YzlPNWpsNFNqejR2SnpjWV9BYzNkSElEVnRUd3Y5SjVudVhvNmU2a3YzcnZuMFZBUnpfZ3ZFWWZmMVBPR2Q2V0phdnVjRndrVE1lNFRZUklKeXZvdjIzM1pzSmhHaVdRRXRyYnFDNFprVlhkY0dKeDYxcHNkZFB3WTh4UkF0ZUk5Q2N4TlF6R3cwWXNB?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T10:10:01Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "b47c80ec80570f1359be6dc44580889a234304cf501049c49bf181ce60a4a046",
+      "title": "Report: Google Is Testing New Ad Formats In AI Mode & AI Overviews - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tLUhnZnVVTHNPczRsazRNb0puQ1VRMndIaGphdE1GNHNoMW5VSjd2NTM0Zk4yUEtITmJueS0xTFFxM3lFNi1YcHlaVHBaMVFzY3RXTHFIUTRaaHhQMm5CV2k0Rk52Y21uVVk2bkpmT0xBU1lVa1BZQlNkSzh4NEE?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T12:31:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "ce35fe7c4dc5f13ef2313d67cf923de99e4e619d6be4f6d3cfb5fa982becc957",
+      "title": "Google researcher warns AI could get out of control - WFTV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQU9NWFZxMzRwc0hBZGpjeVJtRWpnX3lUUE5RUngxOXQwRGdFN2puekJ5b3ZWSzVCV0VRWGVMd0FqRGwwdVZXckxZeUtSSUw2QWhsRi1QekEwekM1LTV2U1FpLXpvcHVMd1RhejExRUo4T1dEb2NwaHprVkNrRUVFWGNuMG00R0JucU1CRElpRTl0cS1VdUhhNzI4TWpLNzZzeWpydA?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T20:54:41Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f6c2c87dbb4d5bbf532632489e5232dc72b6d84632d52e8c73a7341020bda606",
+      "title": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEt2d0gtQzVKekNMTngzZC1sY2F4cXBidXpqMmdoRHI5ZS1HZTF5akRKcUR1VWR5TzB6Y3FPU2ZRaHdMYWZiQTc4Y1VaNHVicDJNdURpRkluUkV5ckc0a0lSemNndTAzU3RqbFZKaElPd0JCYVNQRFFjcUVlYk5RQw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:12:40Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fa2e28551716d2bb5a16e762ce9945db4ce95681e76fb5b8fb5583f0843f6909",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTWlPYTlBRVJVNldFMTByS2JLUF9VNlZxREh5VWt6dHhJeGFMXzNaUHEtbHdob0M4a0xmdHZKWE9kd3hoZGNNekxXTEUyNlExemMzSDhwNWRoVE1EUWFZcHVydnJ1MHFWX0gwdFh3ampnREpOcldKamE4UjdxcW5Dekp6TWYxb3FkUUxEMUFuVWl6SXhyVUxnc0RzWndNSFB4bUJydU9KM0RkX1dWYS1ROEpMTXJVSnJtY0xvZWxUSVFpWDVuVGkwQUhFQjRoNnhxR0tHdG1TRjJYTFRRdXBWWkFLUE9wek0?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T19:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8d758cf7856388200118b543df0167c99f9542a4e8f13a51e58dc7a068b1ec1d",
+      "title": "'I Wouldn't Want to Be Dario:' Anthony Pompliano Says Nvidia Could Challenge Anthropic's AI Lead - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG8zOEdqRngxQWtIbVd5LUYzb0dHMDNlVFM4T3otbmJoUEE1TV81TGNjNEc5Q0E0TmFpdmNGLXF4RHA0LUtFMjFka1J1MVF5aXpIeHdQd1Rmbk9zUW1HV1hRYUR3dUZjWVFWTWV6b3Q5Qm1hckh2Sm9ydG1pdm5XZWxVUXJldk05UGJRTW16NDFkWTNaVzZmQ0c5YVRnSGs2eXc?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T17:30:05Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f0ef7a6c18bd86c933c8298ed039cf6e07a02c8f2bff649cac56d918f88446bc",
+      "title": "Google’s Danny Sullivan on local visibility in AI search - Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3BVMGl2TzhrRDVidkZqZEhUQ3pwVWRVaUxVcUZTX1dzVEFMQWYtdWJmVy1DeEE3UjVYVmhPaF9FZHdtZkt0SG43Ty1MWklqbWtWUU4tSVhyNXIwamFwTV9iMHhlb29oOVlQZ3lZMDktbW1xa1R4bUdqTFZ3aTVKdldoaHViNUJsZl9pMg?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T13:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "bd257e7c61b86c91f30fe57d830cd0e382928f610a183bdae7283829ceb6bd7f",
+      "title": "FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnlESHJpWjRvdlJ6MnVEOGpwT295LVQ5Y3pCU1pOd3NxVVNhdjFFeVMxdk1Ia0xObEdkU2MzRHR2ZXNleTZCTTJjV242cnVyNnFGcTk5VVZIQzc3T25LRWJZdjgzNGd6MzNjYVpWT2hPdzhEaUpYRkVUV0YyaG9Mb0hScEY?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:37:21Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "2b4feb2241681eccfe2323d6d38fabfffd281f48981548a9eab276ff83fba544",
+      "title": "'I didn't expect anything this dangerous, so soon': Ex-Google AI researcher sounds alarm - Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGVpRmhrbHVvOXRuVjFKWHNLcjQ0M1ZveE1yTkdDVV9ZcTBfTFAzN2gxWFZlRkQ3MURobXVqZzM3MHdCbUU5UE1aVVlGbDF0Smo2cWJQbi1iVWRsYTJjUmZ2TGpLcjdTZU5wTjhod1djdGdzS3BmUFN1NnFWRHF4MWJzZGNUYTdHRkFQajhwRmZoTGtoeUhCOEhUQTF3LXg2T3JFaF9hd1FKdDJ4UFpWMTVWWHhOdmM1TFNPTktZNDFwWm8?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T11:18:40Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "0da73564edca731bd7efc91a27f3dba8126872dcb0b27b770a95cd0c69f13ef2",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T17:12:23Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "6c7a1c0383cf60ae8941a43defc42b152afe258742438ff95b1b515725fc3dbe",
+      "title": "Google to AI agents: hands off DV360, use the service entrance - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjByWEFwT0JXXzZXT3MxVlR2NS1TeUlCdUxDdmRzbXNiMWowS1Z4V3M0NEV6VE5YZkZRT0JWc0ZaQ3lBN0VLakNXeUROdF9Wa0k5VGpzWXBfbWJHMTNBeXB0WnBvalZZVnlMdlZsSEM5a1lnWHVDcWRyX3NEd2U1R21iSTQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T21:06:27Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "61c0138eeec863f9357c9db90992b45bd42738afba6bff9d097644fab08464d0",
+      "title": "Google Admits That 'Far Fewer People Click Through To See The Source' In Search Thanks To AI - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmRhWlYtbWVVQjBBQV9HR2pwcXV1b29FVmZNcVZoZG42R0x4Z3ZiN2lySlFKYXN5eWVDcWpqblBRSDAxbjBJd2U1d1Y0V0pTdHlHYjR5QXFNemFXNER5dXlFdzQtT1VNWDJPTTRiZFNEcmtXY3RPWVNpb2g2M210TEpDeERHWjBMYld0cjhzWmNlOERZbHJXOVJTdEJYNjFLQWFEVmRZVDc3Zw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T16:51:21Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "9e6faaf2cfe4faeaf9073247fd32ce09a45feaeeb8f3923146d80529773c3349",
+      "title": "Google Deletes Post Contradicting Search's 2025 Line on AI Clicks - DesignRush",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OME5BZ2FlVXhfb3Bpdzhzd1NKejhDd2o1Yk1zNlBHN08xazd1b3l6RmV2VXZDZnQ2NVRwakdmcUNveWJtZDdVOGlPMllTdlM2cmlMMThCNmhKWDlCOGxvd2ZudDZRTTBLVDkzRW5QT1BJQQ?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T15:37:36Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8254508f4ccc63a00bb117a21713f051ae3a15ba38c7c02d59f021a8d869a587",
+      "title": "Anthropic says its 14-day AI speed limit cut capabilities research on its newest model to 0.3% - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHNFOEZmbHVORTE4WWpYNXpUX3l6bVdKRmNMSmN4Z2R1QWJSRnhvZ19TNjhsd0lzSlFZclJKVU9HZFY1UkRMTURkTVRuVW9WNkxLY213TGNoNUhOSEoxanNIVjdaOG84dllYaWxSQ2Zscm9xNHpXTWtJdzZiTkR0Vm1hYWllZw?oc=5",
+      "source": "Google News AI Industry",
+      "source_id": "industry",
+      "priority": 1,
+      "published": "2026-12-22T11:58:16Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "50a09402437950ee5ab8739283bebb05092514523b024a2961e4c315113fe12a",
+      "title": "Amazon Gives Instinct the Access It Denied Meta’s Muse - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWVRlT3dTTWhYSzM3SUswV1U2VVBVVFV0TnhtNHRWQklkV1N2SzFJWS1laVNTbzVUY2NidDRCdi1BVUl2Q2ZhSlVua0hUeHRjM0g2bUxwU3pSNmRyVXhNeE81U05mcjNsZVZqTXlRZEVPazNwOXEyTC1wOG95T0NFSVpjbkN5NWlYbHVZdG9tSUhZZFpVU2NfZ1plQlhpUzMtT3VwVTMxaGs3Tkx1TlBVWQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T21:42:25Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "30f98eea76f201c5698cb093e1ecde05ebc150f82b4453090d75326e83246c48",
+      "title": "Data at Sea, Panic on Land: Prepping for an AI Future | U.S. News Decision Points | U.S. News - U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd0V5RzdTbnkxTVoxS3NpS1JvR3JFSWRZOHFVbFRKV2FIaVdQX1NQYVYycjRHc0hKaXhMQktkcnB4UVZySXI4MGhsdWdWYlJaRzRlMW1JTUhyU0lZOTBQWHdzZ25SbGx6eXNLNnJKNmRSbG9YZDRkUmVBanItVlpkSkRwcUdQeE1WWXZva2VKVWFjd1pkWlBMcWpGdi1VbGM5WnFGY3Q4cFRoVUVPd3VpNkxzRGRxX3JtSHExblNHSFM0QQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T21:05:58Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e768791516e771fc034e3918735424c9c03de63495e3324934defa1721d476bb",
+      "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnNGUW14b2c5RmZ2MG0tWUhiQnZmOXpjdXpBdEJnUDFuQi1NSTVUX0VMRGpZUExGTldKWV83ZVRVc01XQ0FDTnZHN0RJd3B0VlMxWFRDT3p3TnB4OWdhVzhNaTNNa20yUjFmRjBLdDFPWHAtU1RvLVZNMDZRMGkzSDVjd1RfbHQ3dXlXWEU2WDI1dzItVHFGODJCZmpINWdqOVp1VEJFcXExaVBFajljQi1rU3RGUQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:56:08Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d3ef1b04de8203444765ddac9f273c8762debcba27204e548ca32e3f8d003594",
+      "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review - Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWdTUlpQQzI5Y19GUXJtN2Q0UnpoZ29jR3FwNHlaa3ZJLXc3NTNqTWZyN2NScHFWN2JnTTdEalk5OEwxeDNxbmppdHRVNUlrOVJES1NGSTUyWWNYS1dyNmIyTEJiZmFsY0Y4XzdYQldQV3BwVllZTVhXOFEwc2N2Y1czSU5BeThaSTcxOG9YenJEd2NLc3F6a0F6cEY3a2FVcmFleE1OQU8?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:03:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fe0f1890be00faa01d4d0fe3f815eaadf2d92cf8a1d02565fe40dfbc3a96e45d",
+      "title": "New IAEA Training: Applying AI to Strengthen Nuclear Security - International Atomic Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmw0SnRBN3ZkUlpzZUZSa2I2ZnVlSkpGTUpsSzdBR0lpRlJVeWxKcy1EN2pNeFRyWEw4LVdqYkdTNzFaZmYyUTRHOGJIOU5pTVBubmVPeUpydngwZWdTM1VqLXJ5X1gyc0JJNFVEVG1JVHRpMERtOWpaVHQ1RWhOaEc4cExYWVhKTWRVRjlPXzVFTU5jSFhCVjFaNTk5Zw?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T15:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "b9e146e64e42ed26a4ab8854a2783107ab6fec1d570c459b79539368196d286d",
+      "title": "artificial intelligence glasses AI glasses - Florida Politics",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:39:45Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8f0a25c7d16a16eb6bcdb2b675e5e2130743a8c43aa71be2067249c0391f8de2",
+      "title": "Security in the Age of AI - Communications of the ACM -",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51T0hLb0NMYUc4V1QzQzBRdlZRbEtQeG44NFk2SUE3akpYX1Uzbi1QZmloS3RBUHJkUktCd3Rld1FtZk85OGtFeHN5cS1vTFAtYldwQUxMdmRPVm12OWVYOGtEdkxjN2s?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:09:33Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "62c2395e6d024616db6ead16d6bd0533c99e54e02764b55f28d65309fff7b386",
+      "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T17:35:05Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e3cf7a1eaf1f64d8c3e9e7ffe52cf71b128756ac28653f49b9de76e808afc22b",
+      "title": "A framework for building a sustainable ecosystem for medical AI implementation in healthcare institutes - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TEhDYkpQRjI4NjN1Qm16RkVpdm5ZZEVhbzVfd1B4QXNGZy12eWNjUGc4MUhGbnEwU2cxOTZqWkFld1E1X09hZFJ6UnNkZlM5Ql90cFV5YXdFTTV6M2tF?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:40:59Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "1652aa6555ff5909110b042bcccba02a6798fed1b29d6dbf74b29e33f656c6d8",
+      "title": "KU seeking to start two AI degrees next school year - The Lawrence Times",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNcmJNVXJYYktNVUhSby0zdlhHV1p1Yl92Vnc2UDBNR0pBblh2QWFIU05IQVBtQzA5N3NiT21jUFhTbHJ0Q1BQMW5OUTVMMUh3eUZlYndVZzhvYzVHUG5oZzhMX2c1cU9SNkNZ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:49:22Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "0be4920cb1052d74f2b5dcf9b11407547cb420f6d787c11017d04445462de242",
+      "title": "Operationalizing Regional AI Cooperation in Southeast Asia - Georgetown Journal of International Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkdmOUE1VjZNeGJ3OVliMkgxOEFBeWl6M3lvWTNMS1pnTEY1emtVeWVzcDB4TjFSQzFiZ0ZWcjR5NGtVRVhzTEt1U3NsUUtqVjliRWNyVjQ0NTl4X2lkSnh1bTJ1UDRNSUpPVnVobmVhTmFiU1B4Q0hmak5HM1dmUWQyOXU4TTh2OHVZaUg4MVphUzQ2eURfYndWZ1J4ZFRaNldEMEtsZXJiQQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:35:31Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "44a4e6c7df6e989f2cfdc862bb8c97bf2e358f2c9556ea5d9847cb8d69de7a0b",
+      "title": "White House tells agencies to enforce existing laws on AI - Nextgov/FCW",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlpfWmpYSTNXOUk0eElIUDV2azVYLU41LUljb0ZlaFZZWVprTXl1dmdOSkZSc3JuZmFRbzltMXR4N3F5Xy03SjBOeHMtbENMdUlDS3ZIMUxkT3hKY29LYV8wNWlSMUhUOTBpN1VNNDVlNGV5NGFtUG5nSW9FRktoeWYyQVZVczg1dTVYMHhsbTM4bGNIeWN2Uk54VzhwR1JPVVc3ejRYX3hULTFEVHY2N29mRmN2V0E0UnNjNWE2N29ZT1ZfMmxCWHJBem1LQ1hmOG5Saw?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:29:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "80d854b1d20ad7ed59d8e51906e52168458cb9e729dd468c5ffb6939a1cad699",
+      "title": "From AI Use Case to Business Capability: The Decisions That Come Next - BizTech Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPemlmdFV2bmZlUVY2enN0RTRqTlF6Wi1VdHFqdzdLX25kdm5rNk9uWnVRYTJCTmZxQlM1TnYxOE5NaGxtUmJXMHhvZTNkaE05SGhySENjeEVvaXFvYkh0NzQ2Ynh3SThGWHd2UVVEUDdKaXhiOEx3aXJTMW5xMEZpMGtmSk1GVTJncHUxTzJwRUVFQV9UTU5UU0JnMA?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:32:20Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "809b50cba96cb39453eef69dcb7ddfdfc9c5e4c9c8cff5e47c12f27fd2b728ae",
+      "title": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence - Inside Privacy",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRFU4dERIQ2t1WjB2OHQ3YlAzbk80bnJMeHM0X2JBU0lXLUYxZmVQQnpyMEVTMDhDLUlqOUxTUFlVZEdOckVmcWFFTXU1S2w5cFBvU1NrR1VTREE3czN0WjhqWk0tMzh4eWtraFBpVGQ3X043LWhSU0pfOVFBYmY2QzNybHA0Q1ZCYkxTUVVJODJsSmJPSHZUaUhWczZmMmRSRW5mMmNNbW02b2FsN2RyakZCbmY4R1pMR1lYQ2Y3NDdWUmxoa2ZrdlRvejhHMXlQWXpNU1FfTzhhXzNsM2tfa1ZvaXVtS0M0d2NJaXpScmd0WEJ4Y2FBWnJwVTAwRHJGY1JyM2RtQmdjMW0tQXpV?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:35:01Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "ac14b1bfecdfdd2bcd70e482aa9db9274a6300f16286bdd34ecc399ceb322c7e",
+      "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:13:51Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "dcc70852f70a1ae64bbf42c8309142b7d01d97befda555107a81a0b722d95901",
+      "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed - dw.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJINjBpUk9rb2JFYkVoaFlOaGVzQ2RyS2lkdjFIUURZU0RlVGlCZzNKWEFicVlGLTBycTd5V2E0T043VmF5T2hMQWNDOUo5REFSZVFVQTA0SU93UHhKRjVkSlNHRzBlczNMQnE3X3NoS3JUTjNEckxDMnR2QmxpdmphZG1UUU3SAYcBQVVfeXFMTTJFZHRQSTl0d3N0d09jT1RsMnUzZkdOZS12T2ZHUGZNeEUwRXdvQ3U1clZ0VENYSm4xZHhfaDlQb20wU3ZhLU96eGhLYnYzRVhZMHdaU1VoeWpMUDNvZFFtZGtHb1VyLXNpMkZrUTczWkFKRDAyeG8tRnVYRkxDUXJLeFhaMlp3?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:30:34Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "952e0c33dce708a86a7b18d61e01a0ab4e926fe48af4a2f6970ed046d3f2a439",
+      "title": "Statement at First Informal Stakeholder Consultation on the Second Global Dialogue on AI Governance - Center on International Cooperation",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGRZQlVPOFhmNUdvbVpxU1A3Nk5LWEQ4azBuTnR4TlctZGVJTlNDTWM2S2VwbUI0NFpfZXllUDFaWUlSYWExV2xOR051aXZYd2JDMjFKXy1Ock0xS3RRelpJLVh3SFFrbFNjajc1Unc1REl1aTR0dDdBSDJ0ZnZVWjlIWDNZZ1VvZVdveWJmZDdJRWdtOFdkbm9VMXp2X01YMVdTMEhRMVVmYWdSTVM3cjFBS21xdWhmdklRMWVVWXRSa2lTV04xUGxR?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T17:19:18Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d55128309f9b7766e7e7ad35772be177779a6c34d12af6e99ca37b15896c1288",
+      "title": "Report Urges Agencies to Retain Human Oversight of AI Agents - MeriTalk",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUh2d3NuTVMxZGlsTU01bmlNX2psTjZFMTZMUmlCOEdGaXR0UjB1VGlnSnFXVUJqLWE4ZjdHQlV0ZGxYSG9JMnVISXY5R0dHa09WeUlNR05KaE9ISkdSNERWT3BMcEx1VDlNWU43LXlkVFJTQkM3bENNVDY3SGREaG84eXpaVlN0NFFuRk5vMU8zcFZXc3VEZFF4VQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:23:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "208921a9b8d1f76ca05c871148bb49e31ce835a8c4a9f7f7f1c35b4891e2e69f",
+      "title": "Pope Leo’s encyclical key catalyst, guide in global AI conversation during 2026 - Catholic Standard",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZWF1bE5vX2RnaXUxS0tXclZHN0RwV1Bid3hSZWFpU3hjQzVJejFXaWItRGU3STJsa21UVEdOaGhIS0NEQjlfenRDY0xMbUV4Ry1kU2tlTDV3bHNJVkpYU2l2Z3RFbFZ3V01GVXhRRERweDFWVGhtWWsxTVpJSFhXV2tTcmpyTWpHWm1xRGNsVnRvdVVVMjlXT2VmMWVvYzNYM1kydDZmWjhUTWdHcW80cQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T21:06:49Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "7c465602a5d08112b86ef6d981ae3732f9eff54b958a2b26e524a0fd866c8c72",
+      "title": "Agentic AI Operations in Financial Services: Start With the Foundation - BizTech Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTdoU1hPZFk0bkwtWW9QZnZKMlpGekFCMC16MFZMZXNCY19sbjN3bFpQSjhyakQtRkNEY2s3dk9GVjVXLXAxZlJDT3ZmQnl0YzNMVm4wbVB6cXVFOHdDS1BQLXAtR0tEZFhHR0R1NmlLLTJTaTQyZ2dmZjY1NU44ZFFTVEZ0VHlydXZ1aFFmT2QzZHlQWUhEZXdIVmhlSXotOVEw?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T21:21:25Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "a7d6ebfd41bf6b7dd6b8c48c707edc0afceb6703e196de7f0f2ad1252560a8bd",
+      "title": "Warren Buffett Issued a Warning About Transformative Technologies More Than 25 Years Ago. AI Investors Should Listen - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDN1OWNhN1NhMmwwTFBxVDBBU3psZ3dBT2lQTXpJM1E0MkZMSHF3TmMyMlBRY0NQSHZzVkpmUjFITkktZ0lla2s5dW9RSmEwek44eUpTclNZMlhSd2NRNkRDWEZZTENna2FDSEpGSV80U0lvdVc5NEppTTZRSEhlTmQ1N1Rqdmtva3JzZDdVdVVpMVdMLUoxX1NfbkxxeElIY1lKdE5OTVk3OEpKQWNGeEJUTk5MREk?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:05:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e28650a6d7b704e777fb2055f0c5f82c5943f26c36117d3f7cf649e47b63c832",
+      "title": "House Sends AI Chip Export Controls Bill to Trump - MeriTalk",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTNsSjdMd0NzYWY0elloN09Vc3Q4bnZJWEo5Z2dsWWxvSE9WMEtWaGhvczVweTA1Sk5hYUpZbG5kMWhPT0ZPVF9PZWNqVnlLTnFjZ01paUNKMWsxTXZPRUQxY09RcE1xR2lfX3JmWmNERWJUbU9nSUdVdG0wWjI1Vko4NDhaVTFha1hfbQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:02:53Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "40d630f8948df840c3bee7ea1a4a1c54a2dc7bafe32d19e8f611830645b104ff",
+      "title": "FAA Whistleblower Warns New AI SMART System Puts Air Travel At Risk - MeriTalk",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2JjX2lDNlAtMG90bDY5aTN3Q19SOWR3eThPTmZFUnpxZ25RdXdOaWdON3d0d2ZDcXBQWmx4U0RkOExMWUVackx2Z0MyNVNkWGVSYXBwZV9qSXF2aHlRYVZWY2NEcUpLVG1LNm02OXFNdWhjNjhYVjMtcVlEV2JGdndnaUdIQjNDa2dSSUJHaEtVQW0waDcwLVg0Rkt0eHhlakdZLQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:22:20Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "a8bf99fe6e0b8dfae4cfc849583ec231252fc4da560889e2698c7e46e8ab7033",
+      "title": "Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGk5aWJyZENJSHg3X2thTExxbkVkbEhyaDFnRXI0NXVjVUE5aC05RmlRbmJyVERTdFJXQUQ2LUdXbW9tc0VVcE4wamwyQkQ3d1BvWWJQRUhCMlVhTDY0UVNmNjMtVVpGNXBrX3B0cGphclFQd1J4T0QyVW1EOXhhWExjT19HX05LT1U2Q3BCeHhVR0Q5X09PcHFRX3BackQ4bEpSS2RZeFgzZE5VODNrWFVLaDlNNVhMOS1Pc3Q3ZnRTcFkwRFNpdmFsWW5pVFRaYXNWNWxn?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T17:27:34Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "4b9ec0c1389c161d9a96c59170d67d2d6dfc6a9b4cd95e75e08962baef021537",
+      "title": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027 - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWtOWkUzdXNtYmZkcDJkdFl2VTBmc3ZSNlFuTzFOQ3BtZ2lUNEZxMUVWNUlkU1VoVTJrMmRhbDJ5UTBwV2Z0R2pCUk1CZnJuQ0p2OTNmeGR3Z0dMSjN6WFBrcng1UWo2R3VsX1dvY3k3blBYa1ZFbl9USjkxemF5WUZDbEdwWlVZ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T11:50:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "137fe0fef0ac71df28ec8e2bd4f1c19ec6467a22fbd5a28d92aec4235417f5c2",
+      "title": "What AI Chip Tracking Can (and Cannot) Do - Lawfare",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGpvblpZOEpwMGRKU05JamRTYTVXTHFpWGUtRjkwWC1NWVRFQzVuZ1dUQ28wNW1OZ2Z3bDZ2cG9xWWZSYjg4R3NYU3ctVlpYbkZoaEFhNlQ2X0hoR3g0VGRnaXpvZTRBLXpvM3BrdWNaVGdRWVpxWHVDWHl6d28wQ2dTMU0?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:05:27Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "785d2f3d9cd784c87f0090fabee58feff6b6645aa654ac4f9b1945a462c577d7",
+      "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFhaeDN1ZEh3VnVxdk82TVFXQm9NMy1jN1VidExSSmZHa0NERWRTYnpYdC1peklpV3ZOUGpKS3F1a01HamRTeUNxbEdGRlI1SXZvajlYOFNsblpDZnI2d0tpVlhpdzJDYjZ2bGtBTGZySlVTb0ZNSDkwZDFXVUIxZ0JONy1yUQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T10:11:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "290164acf1090ce89ba6d3395773093faf8705087fd59845c31598f3afbde31e",
+      "title": "What AI Scribes Mean for Nurses and Patient Care | MSU - MSUToday",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMb3NjeXhRazhsZjhTUGozdWEwZk92bkZ2SUZZT3hzcGpDNzFMU3ZsNUpKUTAwMXhoUzFvbVlDY0Vsc2phd1NiU0RjdnQwSFIyTXlxZHgzdXI1M2tu?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T07:00:09Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f5aa48737e728b397116ccb0fee352b4c2c745cb2a9b25ffcba3f4022a5d7a04",
+      "title": "IBA Council approves two Bar Issue Commission resources to help the legal profession navigate the ethical challenges of AI - International Bar Association | IBA",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORjdiYnlvekp0cVlHNktEUnIzWmlnVGFuQ0RkY1h3Q0thTHZVR0xQM2FTX2JjNDBBa1N2UVhpbGl3Skd5OVhBLTZIRkJ4YlVWV0N6cG1aZlVwV0lQaHg1UjBjTTBMeFY2SW1YaFhtVXp3elhmRXZWTVUyRzF3Rk9OcEZYNU1sWTNBOUZGUU9lZmpULW8wVGZTSm9WYUtRTDBrWEdGQWFrS1l2akJKZlVSTHpqVUZZSHk5ZG5xZVFkQlZpTWN2MjdmUEZOMldidWZidXdKeEF2a0pPWE40cUE?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T15:51:30Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fd91136ad16872f7ff2c6fd39bceec0312ce24b769040a8267fcacaa8716ff2c",
+      "title": "Tenable Extends AI Reach to Open-Weight Models From Mistral - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTV4OF90S2lZTjd4cmg2R28wY3REVlpxc25yYnk5UW1OS1p3QlJsVGR3LTl6Ul93cjk1OFhLczZtemZJZElBaWpLcUZjM3FPSzc5eW1nVzhCWEdSbFFXUHM2Z2VQYmRTajBwdElwSUd4RWFjbEJkVzRDZklwMW13TU5xZEpIaktPS1I0ZFh6a0pLcGxRczZGdDIxZTdnUEk?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:41:15Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "614ac8c5daee160296ecc7ab4a5da707a041f8a9c432415063c7566406bcc167",
+      "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:30:32Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "6172d971cf093742bb2fcae4ffd8f7648667991bd2a1a05227abd303a96dc621",
+      "title": "Brazil's Chamber of Deputies Delays AI Regulation Bill Vote Until February 2027 - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1h6Y01Mb1RkSlE3djJpY2hvZ2pWYnFfMEhtc2MySmUwZDRIdHdEdDNRelZXUDRtNVJXUUNJSFJiVHY3QWc2NDFSSGh1UmNKOUZMTHFhZVA1U0c0X3lKdlpPYmZXRWZZSmFuanZpWDdrVmVJVUptd3lGRmZoMTdLWg?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T17:19:36Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "680ce3225490144d5fd5e8fb06f15a0ccb084acdfd3a7b9854533f7084066e0c",
+      "title": "AI governance for asset managers - RSM US LLP",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDlBcVBjV09xbTdRZmI3eFdFaWtnNkc1b3hLd243N1hKMzBEMEl1RVZENXhXd05WV1dIdmZpb3pzX0tVMlNGM3NOU0QwMzRLWEhCOUtlMHhDa0lRMkw3ZDM1ZVNGVTZnV1h0OEhBYzQwbVVJWENOb1A3SkpydEp3YjJ2anhzTzE3d21yNXhRSGdueDZYWDVNWg?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T12:57:04Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "9cfbb630d8e651f6474077a7f29e5d34f95c81552c1fd13d8a93ab99f855a25e",
+      "title": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pbGpMZ0tVM1prTHA5NUdKWFotaUhJWVVwc1VRM1hfSG5ZVFJvWE1sLWRnQ3pyUkx3UHdoQWpmYkFzdUEyN1d3bnk3dTN4d2lYTXlTZW9qSElOcWFGbmZ3S1ZMNzdkZGlvUHBnY1ZtWDI2T2FtclE?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T16:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "531ecf477f7869d2b5bcd4d1a7656c0c90df45cb06355c3f66438f4238791aa1",
+      "title": "Why BMW Oxford is putting trust before AI scale - Automotive Manufacturing Solutions",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXlqRFZNZ1VhcllGamFZR2RMZlF3ZTRLc1BTekhxUklCbUNQSGM4SmRwWVd6ZnJJMEtfd3VSM0RLWURRRm5EbXp1bFpqMElhUGJOa3A4QU5DdEJSdElYZFZJUlljTjE5NjRYVHkwM3FLNkktNk0yVUtfUUFBLXFQYXJGaVFsMEg5V3pGZ19WdXBxOExpOWtmY21kSTJkWHktc3FoRGFCdkdUVlFfVmduS3V0b1Nha3FWS2NKRlVVQnVYa0Iyd0k0NkNDVlp5ZUxLbFE?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T13:32:12Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "9d8dc95727ef1c826b0e5564a756279ae6c5636ea78ac3866df65e19a50248b1",
+      "title": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:45:50Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "fadeaa995323d199975b2c5645b9c275c0c6f34465f324e846ccd983d6204cdf",
+      "title": "A.I. vs. a Killer Disease - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NRTEzNzdGTWg4WHlSQ0I4MFhQTFZuRE1GME1rRkpZamlYZHlwU0syY1h4akJSaTJHc0FiRGNDa0g2OG9YRm0wZEFmbFB0enV5YU5OaExVcWxfc0hzNW5WS1dzZlRNTjNXNkVDclhic2VLQQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:38:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d76333a42143c75ec5c9a286b787474b878c171eb56ab5d51890e6a6f3e03c25",
+      "title": "A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsb3RpaWtUdHZPQ2dKTTdHbGhTSVBBNjFHcEpmSGV3bHhaeUhYcjJaQVBzbkpKOG9QdUhiVTEzYi0yblBjWUlqei1oRHlseTFub1ZlYjBFUVJicU51T2V1RmEzNFN6Wjkza0gxWEtBU2JGSlRQakh2d1RB?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T20:27:18Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "46e7dc97e04df87b5355257d4b98eaaa1065225466a897335a4c7b6385c0fa14",
+      "title": "Machines aren’t out of control right now, humans are - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjFsVlFvZGF3WkZaZGVjdlkxRldlbHFvcDF5ZEJpVjFQZVZTYkpXdTFmZzEta0QyNFJURnZNcEZWblozX3E5RnVUX05oRmJWdVY4WG8wQ2EyWHBzRnJDV0JVM1c2czBUNGZJbHVSaFlvd29NMXhfM0o2YUlQcEFidDF0aE5qdnFwWWZuOWdjcTc4b1ByX3ZELQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:15:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "9dcf0e7fef08387e80290b65d24cc1fb68834f2626b1f5ad95bf35769e791deb",
+      "title": "Timothée Chalamet Has Some Thoughts About AI Safety. So Should You. - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWkzcS00LUVHeDdxQWNTU1NpWFpNYm56MWNMMFh0ZndfR3hCQnBRZ0hFY1ZVdEQwQkpwN1BXYnRkOWFaemhLUWR4Q1VJODVTWEZsRGdDTnV2MERDdDNuN0VfWkRJbV9DNWZLSUZ1X01USGxCWDkyZXFubHNjcWRNT1RldzY1WGNObW11UzdCRV9DZFlSZmw3cThjVzh0Z3Jtc0RRZzhZUmNaX0RwNEpPNnVudFJPSm1Ra1VQbDhnZzdENWxRZFBlY1dPX0hfQQ?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T19:23:46Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "7d0ed38f33db295a771f260e136adddc9b8d4183093559ebb93765a038fc98ae",
+      "title": "Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE90UTJlaE54a2l5YkZNaldZYW16YWZsTWVORjNVcHIyU1VXSzhRN0ZqZXA4R21Gc3JDVVN3NmYtdVdNWTkzY2IzOFdabWRYQzQ1cHNBNW9tdXdIRjFqWTAtU1VVVkk2eU5nYlJ3U3htV0doREZTbVAzUjNjS080Y0t5emsxQ1ZMM05RdHNvSTRRWEExdm1QUlhB?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T17:41:14Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "baa6e123ea1a554441ae3fedcff36a6032d2e2f7e3ff72071ab32e122d8beb63",
+      "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEd4LU9jVktkVUZVcDZ2alkydDZDZTlzZHlLcEhqSS1RZGQ5b2J4bVY3ZmJfWDFYclNOWEIyZG9VcFhiUXNRTHpvSGF0bC0tV0lNU3BpSGUxUktSR0V5dEJXc24zR3VlaDFPWTFnWGVhNUtEemF6V1U0S1A4NmRVV1ctTW1OOUUwVzUwcllGRkdHUVlzajJsckNzVUlfeW1ibWdrWjZUdE82akhfbGJuRmtGaGE2cm5Xcm9HYlNZLUF3OE1FMEEw?oc=5",
+      "source": "Google News AI",
+      "source_id": "news-en",
+      "priority": 2,
+      "published": "2026-12-22T18:40:12Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "c676b9f3c36e787d25ca557fb74666cec178b4d257d9ecc49387571ec3c604fb",
+      "title": "人工智能进课堂 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40TW1RcF9mMzVkR3NhT28zckM5Qk4ybEpuTnUzSkZxYkZiVHNUcWVPRVh2UmgwOHQ2R1BrSEFpMHhvRUE2SDRRRGQ5UGdPa0V2d1RFTER6ZFBJT2xnQkZRUHNmeWtOUUFLeDc2bXlyeUJ0WVNwQTRSZ0pZdnVidw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T20:21:56Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "e3009dc297b8c65ce09f5f3642f21b1c55a5692054103db98cc194fba20c1e49",
+      "title": "德媒：人工智能博弈 中国即将领先 - 文学城",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oalhRR2l3V1o4cmlSVExsbTVGOEZicmxSdGk2cjNGbGI3Zy1KejFJQlRlUFFFZ0ZEcHIwYWhRaUl5OUxxbS04dXo3SG05ekhjYi1LUVJuLXNBekMzdTJkaW1LNGpMSWlK?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T21:15:54Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "88faa88d51db9af4e66fafb0584745cc178c3cdccbac0ed7372dfa3903b18a0a",
+      "title": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ - RFI",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdElWbk5pcjhJVzk4X1ZWbEg5OElwek5UVmhTTzAwalduelJjckE2VkQzY2hkRmJ5QTZJRmpGN3h6WkNBa3h1a0J5Wm9KQXRNWXA4WUFzWFlUY3dYM1EtZE5sQUd0X0owZlF5ZmNCbUJqeWNjekFZZnh3NFUtY2dHS09Ebm4yUTZMc1BuTUJIN0FZZXh0NEY0UC1TMVcxOHNUNEV6UDJSaUVUa29pbEVvT3ZFYUJzY1JLd05Cb1c1akJHaEJBd1ZUSlBnS1VrY0o4YXNLcGV0OUowUjVmM1N1SkVzRURMcTJXT2JQSTNjN1ROa19FUHRTd2pkcW4yRmYxZHQ5Rzd3VWhqOVF0YzcxamZVcGF1ZHcta0UxM3pXMzB3M192QV9EWjVfU3BJMExMVkRLWGJOeDZwdXpNc0ZjeWtocjc1QTdlRnZTNkVUXzBHbWYtQy1UYWlHWjVheW42WDI0alJpU2k1N2JJUmdnQnJfUmc5NFhHVTdPRUNaS2ljTFZ0Ylh3bFhQSXN2em82cTFtLVM4LVVxQ2tQZE5RX2dTQ3NHeDFLWGtkdVRNNUdsWWhBMGk4SlRUaXYyQzg?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T21:39:02Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "1b50afc9961947379162e6db242bd9e2e5a5b9b4eed8d96d576ba6db187e9a5c",
+      "title": "中国支持民企主动谋划发起人工智能等领域重大项目 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YTWFRQnlIZWNndnNyRnc1RXlUbjJTSW50bkVLUXhaZ05HMDlpNjI3NE1xVmt6YzJnbEJxMnVkalVDdDZ1ZWplYWpuQ2gwNElvLTdwT2tVb2NjcDRKVmFaMkx4MnlIOXJN?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T13:54:42Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "cd75d820d48cb0b8fd4dac3e155a2b4521d4c504a4a3c0d946ad9974124d87d4",
+      "title": "深圳持续推动人工智能产业全链条发展（“十五五”开好局起好步） - 人民日报-有品质的新闻",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYWDRkalRwY2l0YTlEX0tBT1JGcGt0QVBTWUlDa2VROV9nV0dCcE1oNE91R00zaGpCa1BaNU9nUXlKQWh2LWJ0Z3E1UXJLaUxXZTVHOVVYNkFsNnl2eGJpaWdMdEJzVkox?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-21T16:00:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "472ef9d7bccb96e510a5be4382aa0e49c36116e082a03aa1c233a8be31833b00",
+      "title": "王毅出席世界人工智能合作组织理事会全体会议 - 中华人民共和国外交部",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVG5VVkVqX3RlZ0ZYcXlyQ0g5cjhjTGVWbXl6bjVqR0s2NE9HZUxWeFZ6aEtaMXZBdkNhR3N1TUd1WEk4b29mSEhpMGJOdTJoQlFTX3dHQmk1c3hDWUN1YWJGbGJRU0hBOE9vQzVrWDhfN1JqMmMyLUZYSXBPWmNIanJVVld6d1NWTVE?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-19T10:41:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "be7a379dbc91d26585198371657a78976e068ced44eee3aeeba080fd8262d5ca",
+      "title": "山东大学主办人工智能时代考古学科高质量发展座谈会 - 山大邮箱",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13VHc2UXgtbzJlNU9Sa1AyWnJuR3NMQ0dZeFFBbkE3LTgwbllZTVpFQWd1aVhKckpjYlV6N1hHTzh0UmJjWFpXTkxtTGYzaTZvSTFHN0lhTjdOaXZf?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T01:39:27Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "d2825e292f670f7b46a2e3d458055184a1ac0fb91caaf7c8e8a47da2536bc3cb",
+      "title": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 - 美国之音",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUHgtWEl5MXRtQk42UXZHeW5lWFhKQUVweWRscWRjWFdCb1BPajJHZm9tdUUtNEVVQWN5NW5GemFnLTBTaTdadmJaUnZfQWpOa18zcFJYRGF6NlBIQXRUTjc5b3RyeUtqa3RXMUtmUVl1YjFpT0pSMjh2enpDZWtyLVpOV0F3WGhTOWtLWFluSm00eWZyUVVVdUozdERwVlBMdFI5YTUwUllrUdIBrAFBVV95cUxONTJGZ01ranRmd0N4ZWRnZzZCRlNleHdJNU5CRkRfUHFxQ0otcW95Y0I4c2psbHFTRlNBdXBJUi0xNTdpNTRFbTJvV2txdXhpOGpXTzNfSWhEbnFPOEUxU2dkVUwtaHVvTmRMeG1fMHllVmVXZ0lZWndwTy0tNHBRU3NfZGRrLXlwaWRFcnU0ZmRCd3JDRWl2blFiZDg3MDVmRVdueFJlMm9iX3ZP?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T21:02:22Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "1315eb7db4e60631c9ec94fdf39208c4561ec08503092664d6505e13fbe80897",
+      "title": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片 - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRGxsSkEzNUl6MmdORGZ6cVc4MWlKVkZVbUxaMVUzTExhZHdQNm1sWDdUd3NGenM3blFQck1FSE5BY09QbUNTRjJSYXU4blpyZ3RpZlNOS29tZS01YVJlb2pyaGhqRGEtWnhiOW8zazNwdnByQXJfNWRJNnBrT21wYV9wTjdRU3V3X0lNUlFxMVhwUXB3TkI1azhLOWJQYktUbGl4SVJpYnVqWWIzUTNqWFpMY0lCTHVyY1A3anpKMXhpVkxQbDFfZGVaVzNVSTdKVDRIalc1NmhPZklnLWtyal93M2pHcmJhSW9EeFN4T3NGSlpmcFJaRUZBYk9uazRwME9ZQ18zYm5STnZGTTJXcjBMUGNGb3lWM0huQ3dXeDlJU0Vub3RjalBTTFBLMXNTUjY4cHVjcEtpbkd5ZUZWU3hrcFBwd19wbGs2VXVMRTNCbXZUSXBRa1dmVDVMSy1Od3c?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T17:03:19Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "f3547d8d0a23c1c436e32292eebda065f74894be92688f68d871f9370735b155",
+      "title": "SAP就收购人工智能规划平台Pigment展开独家谈判 - AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNHFIS2hCaVVDdWQyMVdRN2JiU3BWODRNLVNvSXlyS0Z5Sk1nQlZxc3FWQjl1ekZnckhJdUw4R21HMnJzbG92MHVrTFNnTjVUcXJ4S1NpYjRCd2FYdjE4aFZmcEpack1QeV92T2NhTlo?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T18:05:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "ac7f34b27d2845fedea168b35c55eee846b0ec6230a4d6f842531120598fee88",
+      "title": "设计创意学院与小红书RPDC联合发起的“AI Builder Campus创造营”第二季收官 - 同济大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMGtSYWNkNE1nUkRVTTFrcDgtRGFDQldXNGZKaHN2UjJHeG1aeEFRQ3BFRFE1Q1ltajdvMTFrUTdPQTFhd2tPOGZSRldoa3VEQVhIckNsOEsxWTQx?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T15:03:31Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "8b446c807f9ec6e7d5f4e2cae94f129b78bf44a135e518408bc42ec4199110f1",
+      "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zNDNQX3lRcjNKRVdqNGE5cjBOdncwNUtua29UelAwdVN1b2ZCNUFXWkFfQW9lc09JdHBIdzc2NXBLaFR6dUJ0anRiYVFSLUJyTHhZOTNQdHp2dXJXeTFWaDRZT0xVRFZ0?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T13:05:33Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "a6f526a0e6b018920b11a880cc47aa41afbfc5331c083fa07c07b7f68194723a",
+      "title": "“反AI交易”兴起！印度股市上演“过山车式”反弹 已收复年内失地 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KNkhzU0FjTWhmTm5xQk1ib2JsUmRuSU1SRmQ2NDIzV3pGSW9Bek5VVG9la2F4dWhkTWtwSUlGRE5KRDY3RHJ4eg?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T21:43:28Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "802d772a659ac847e99be0404f86502b9f5f157526251254b46958976015dd9f",
+      "title": "汇正财经2027年度策略会圆满落幕 解析科技产业发展与资本市场新机遇 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwVHNhVkhxeGczOTlkTXc5c0RVdHp3Y25IcXZWdmFCRnJfZXktb1hfcGFkN2M3aHZZcWViczdDbEs4aFpZSzN3YkZlZUxMUm1BQ0lZRW9zZklOdVVwUXNpRw?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T18:39:29Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "b660a0a36de33887545bc46639f63fad6a9d88bb950e8cd18c950c0d6e0de915",
+      "title": "汤臣倍健1.75亿增资Kimi 累计AI投资近5亿 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDZoOGxJb1BsV2M2eDNubXhadmhEVUhUSFA0LWdVRzhzaHFpMkRmcjl2LXF2eFZlVlRxSjBreThiTTRHcDFVZUpLSVMtaEIzMnpvVHFpN2RGTzBwbV9JUExwMVI4WWpMR3lXSEE3NEE0QWJjUm5vSWZfSGxESWVycmt3?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T20:31:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "eb19ce40186ed4cc33c0a91dc0c9ab6eccc3fbb67b8ac1f360e61299229ae501",
+      "title": "中方必将坚决采取措施予以反制 - 天津日报",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRzBLVFZUZDZUc1BNb3NTcEdKbmFQUWdtVnI1MjJTOFNtMGpvX3JrdWZhREFNU0dzazNKNWhRT3hFcHJZaWxvdC1vOUdxNWpKLV9xZWhZQmJPRE9sVkJKb3NEZ2syM1pZR0J2QVhOa280emxKOXdVaVNLeGZWVzVZSTln?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T21:25:19Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "74a06fbf3951bc5e65003fce254dd847c7874ac777082d614f2115753b285f40",
+      "title": "AI赋能安全 智护矿山未来│中国煤科重庆研究院主办第二届“AI+煤矿安全”应用场景创新大赛 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UeTVnYkNWcjFKWXlqOThrSlR1cXpZWUhYc1JqcjFkME5TR2VSZFNvbWR3LTJmVGp5a1R5WlppYWlVWVJSR1pYbm1VZDM3SFFrVnVzWWhjUU5TZnRZQmtTLVVkWWpCcW1hUTVSWU15cng3UQ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T17:38:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "5f2e9e2245351989554700c6ee7bccc6168e7a9e0a5d19cf78140f830fb372fa",
+      "title": "厦门广播电视集团与厦门市人工智能创新中心达成战略合作 - https://guan.media/",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Z0JGRG13Ry03Wk5DWEtJQmVKUGhVVi1sZmxDT0ZPeVhPVHZCZEJySkNNRWhlX0I0R2lEQlhtTGFDWjlMSUl5Wl9zek5uejVTTXhZ?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T13:26:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
+    {
+      "id": "240fa7dc599edbdd5754db5f62934fcc6cd28d295877af2b1c05f8129d0fc84b",
+      "title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
+      "source": "Google News 中文",
+      "source_id": "news-cn",
+      "priority": 2,
+      "published": "2026-12-22T16:11:00Z",
+      "first_seen": "2026-12-22T22:00:45Z"
+    },
     {
       "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
       "title": "Opening an OpenAI Office in Canada",
