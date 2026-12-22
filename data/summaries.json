@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-22T08:10:55Z"
+      "retry_after": "2026-12-22T16:00:19Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -6251,16 +6251,67 @@
       "summarized_at": "2026-12-22T00:52:00Z"
     },
     "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-22T07:25:59Z"
+      "title_zh": "游戏开发的下一代技术",
+      "summary": [
+        "OpenAI 推出了 Voyager 计划和 GPT-Ada 模型，旨在帮助游戏开发者在更短时间内测试更多创意、承担更宏大的项目并精炼游戏玩法。",
+        "通过与 Native Foreign 和 Amersia 合作，利用 GPT-Ada 将动画电影《CRITTERZ》的世界转化为可玩的 3D 游戏，并保留了其视觉风格与角色动作。",
+        "OpenAI 的一个小团队在两周内使用 GPT-Ada 和 Unreal Engine 从头开发了一款原创游戏《Bite Size Town》，实现了高效的原型制作和复杂的物理破坏效果。"
+      ],
+      "company": [
+        "OpenAI",
+        "Native Foreign",
+        "Amersia",
+        "Epic Games",
+        "Unity"
+      ],
+      "topics": [
+        "游戏开发",
+        "人工智能",
+        "3D 建模与动画",
+        "GPT-Ada"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-22T15:00:58Z"
     },
     "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-22T07:25:59Z"
+      "title_zh": "Hebbia 使用 GPT-6.3 以减少 40% 的步骤获取正确答案",
+      "summary": [
+        "Hebbia 借助 GPT-6.3 Astra 帮助交易团队在并购分析中花费更少时间拼凑数字，并能以更少的操作步骤得出可验证的答案。",
+        "GPT-6.3 Astra 能够高效处理跨文档的任务，例如将贷款协议中的定义应用到借款人的财务报告数字中。",
+        "在资产管理组合审查中，Hebbia 利用该模型准确追踪和重新计算了复杂的贷款契约、修正案及杠杆率指标。"
+      ],
+      "company": [
+        "Hebbia",
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "金融分析",
+        "并购",
+        "GPT-6.3 Astra"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-22T15:00:58Z"
     },
     "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
-      "error": "AI提炼失败：模型 API HTTP 503",
-      "retry_after": "2026-12-22T07:25:59Z"
+      "title_zh": "在 Daybreak 中引入 GPT-6.2 Cyber 及网络关键模型",
+      "summary": [
+        "OpenAI 推出了 GPT-6.2 Cyber，作为其寻找漏洞、修补程序以及进行漏洞红蓝对抗的最强模型，同时扩展了 Daybreak 平台对网络安全任务的支持。",
+        "测试表明，GPT-6.2 Cyber 在二进制分析、漏洞利用开发和修补编译二进制文件方面表现卓越，且在面对生产环境中的加固防御时仍能保持高成功率。",
+        "OpenAI 强化了安全防护和滥用监控，并计划通过 Daybreak Blue 和 Red 逐步扩大受信任的安全研究人员和机构对网络关键模型的访问权限。"
+      ],
+      "company": [
+        "OpenAI",
+        "Amazon"
+      ],
+      "topics": [
+        "网络安全",
+        "人工智能",
+        "漏洞挖掘与修补",
+        "GPT-6.2 Cyber"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-22T15:00:58Z"
     }
   },
   "quota": {
@@ -6302,11 +6353,11 @@
     "2026-12-19": 5,
     "2026-12-20": 6,
     "2026-12-21": 3,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "last_run": {
-    "time": "2026-12-22T07:10:59Z",
+    "time": "2026-12-22T15:00:58Z",
     "attempted": 3,
-    "succeeded": 0
+    "succeeded": 3
   }
 }
