@@ -2468,19 +2468,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:12Z"
+      "retry_after": "2026-12-27T23:04:31Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:12Z"
+      "retry_after": "2026-12-27T23:04:33Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:12Z"
+      "retry_after": "2026-12-27T23:04:33Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:12Z"
+      "retry_after": "2026-12-27T23:04:34Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:11Z"
+      "retry_after": "2026-12-27T23:04:33Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2805,7 +2805,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T18:58:10Z"
+      "retry_after": "2026-12-27T23:04:31Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -7343,6 +7343,74 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-27T17:58:18Z"
+    },
+    "a4decc37e8e050ba118af5eb22759214f3ac1172a800c1a40ef512703eabe315": {
+      "title_zh": "Google says its AI guard cuts attacks nearly 3x. Its own paper says 2.2x - PPC Land",
+      "summary": [
+        "Google DeepMind 发布了一种安全监督代理（Guard），用于在 AI 代理执行命令或发送数据前进行检查并拦截风险。",
+        "官方博客称该工具使成功攻击减少了近 3 倍（3x），但配套的技术论文指出，与现有防护措施相比，实际的提升倍数为 2.2 倍。",
+        "该安全监督代理目前已在 Google Antigravity 的个人版自动模式及 Gemini 应用的代码执行功能中进行首轮公开推出。"
+      ],
+      "company": [
+        "Google",
+        "Google DeepMind",
+        "Gray Swan AI",
+        "Anthropic",
+        "Amazon Web Services"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全",
+        "提示词注入",
+        "产品发布"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-27T22:04:38Z"
+    },
+    "da0db497fe2c42a69e645a92d2efb227674f1fa88f0c87382b9d38cfac422af8": {
+      "title_zh": "New poll finds U.S., Europe are pessimistic about AI - Mashable",
+      "summary": [
+        "YouGov 的一项最新民意调查显示，美国和欧洲公众对人工智能普遍持悲观态度，39% 至 53% 的受访者对 AI 感到悲观，而感到乐观的仅占 17% 至 24%。",
+        "大多数受访者认为 AI 面临的政府监管和监督过少，且普遍支持放慢 AI 的发展速度但允许其继续推进。",
+        "民调还显示，西方的悲观情绪逐年增长，例如英国的悲观比例从 2024 年 9 月的 34% 上升到了上个月的 55%。"
+      ],
+      "company": [
+        "Anthropic",
+        "OpenAI",
+        "YouGov",
+        "Gallup"
+      ],
+      "topics": [
+        "人工智能",
+        "公众舆论",
+        "政府监管",
+        "民意调查"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-27T22:04:38Z"
+    },
+    "3b9109eb0163df32e29ee087016bcaf7e9118d20a1a7f3db99eae1e93e8e088b": {
+      "title_zh": "Google AI team lead — How a Non-Developer Liberal Arts Major Succeeded in Silicon Valley - The Korea Daily",
+      "summary": [
+        "非开发者、文科专业出身的韩裔女性 Sujin Jung 成功打破硅谷壁垒，曾在 Meta 和 Google 担任 AI 用户体验研究团队负责人（AI UX Research Team Lead）。",
+        "她在新书《我是一个不懂代码的 AI 团队负责人》中回顾了自己过去 25 年在硅谷各大科技巨头（包括惠普、英特尔、三星、Meta 和谷歌）的职场生存经历。",
+        "她认为在 AI 时代，能够真正理解人类的“文科能力”变得更加珍贵，盲目跟风学习 AI 工具并非终极解决方案。"
+      ],
+      "company": [
+        "Google",
+        "Hewlett-Packard",
+        "Intel",
+        "Samsung",
+        "Meta"
+      ],
+      "topics": [
+        "人工智能",
+        "职业发展",
+        "职场故事",
+        "文科背景"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-27T22:04:38Z"
     }
   },
   "quota": {
@@ -7389,10 +7457,10 @@
     "2026-12-24": 4,
     "2026-12-25": 5,
     "2026-12-26": 5,
-    "2026-12-27": 3
+    "2026-12-27": 4
   },
   "last_run": {
-    "time": "2026-12-27T17:58:18Z",
+    "time": "2026-12-27T22:04:38Z",
     "attempted": 3,
     "succeeded": 3
   }
