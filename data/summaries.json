@@ -2468,19 +2468,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:31Z"
+      "retry_after": "2026-12-28T03:08:34Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:33Z"
+      "retry_after": "2026-12-28T03:08:36Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:33Z"
+      "retry_after": "2026-12-28T03:08:37Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:34Z"
+      "retry_after": "2026-12-28T03:08:37Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:33Z"
+      "retry_after": "2026-12-28T03:08:36Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2805,7 +2805,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-27T23:04:31Z"
+      "retry_after": "2026-12-28T03:08:34Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -7411,6 +7411,72 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-27T22:04:38Z"
+    },
+    "bb8863b296211211bef79ff8d4691113ba45f0ee6735e1ab25e80db55353fabe": {
+      "title_zh": "Amazon Could Open Door to Meta and OpenAI Shopping Agents",
+      "summary": [
+        "亚马逊正在考虑与 Meta 和 OpenAI 等科技巨头进行潜在的代理购物合作。",
+        "此前亚马逊曾对第三方 AI 代理保持警惕，担心绕过其店面会影响广告收入。",
+        "尽管消费者通过 AI 发现商品，但多数人仍倾向于在亚马逊完成最终购买。"
+      ],
+      "company": [
+        "Amazon",
+        "Meta",
+        "OpenAI",
+        "Perplexity",
+        "Instinct"
+      ],
+      "topics": [
+        "人工智能",
+        "电子商务",
+        "代理购物",
+        "广告业务"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-28T02:08:41Z"
+    },
+    "9d573a1a34bdd8c7c8a45ca0f8237a2620779d5e230e3ba6f2329198091740d6": {
+      "title_zh": "Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow",
+      "summary": [
+        "谷歌为其 Gemini 模型引入了专门的密码分析防护机制，以限制其协助破解加密系统的能力。",
+        "Anthropic 和 OpenAI 此前在测试中发现现有加密系统存在漏洞，正加速向后量子密码学过渡。",
+        "美国当局敦促加快过渡到后量子密码学，以保护国家安全和关键数字基础设施。"
+      ],
+      "company": [
+        "Google",
+        "Google DeepMind",
+        "Anthropic",
+        "OpenAI",
+        "Blockstream"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全",
+        "加密技术",
+        "量子计算"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-28T02:08:41Z"
+    },
+    "604ea1d5532669dbafb63200e4d4fe5e44c8106f9aed8408e69e4bb7415af7b1": {
+      "title_zh": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+      "summary": [
+        "英伟达同意以 129.3 亿美元收购开源人工智能平台 Hugging Face。",
+        "美国和欧洲的立法者及开源倡导者对该交易提出了密切的反垄断和数据访问审查要求。",
+        "该收购案将英伟达的硬件基础与其软件生态系统及开源模型库紧密结合。"
+      ],
+      "company": [
+        "Nvidia",
+        "Hugging Face"
+      ],
+      "topics": [
+        "人工智能",
+        "并购",
+        "开源",
+        "反垄断"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-28T02:08:41Z"
     }
   },
   "quota": {
@@ -7457,10 +7523,11 @@
     "2026-12-24": 4,
     "2026-12-25": 5,
     "2026-12-26": 5,
-    "2026-12-27": 4
+    "2026-12-27": 4,
+    "2026-12-28": 1
   },
   "last_run": {
-    "time": "2026-12-27T22:04:38Z",
+    "time": "2026-12-28T02:08:41Z",
     "attempted": 3,
     "succeeded": 3
   }
