@@ -2468,19 +2468,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:31Z"
+      "retry_after": "2026-12-31T23:06:44Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:34Z"
+      "retry_after": "2026-12-31T23:06:46Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:34Z"
+      "retry_after": "2026-12-31T23:06:46Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:34Z"
+      "retry_after": "2026-12-31T23:06:46Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:33Z"
+      "retry_after": "2026-12-31T23:06:46Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2805,7 +2805,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2026-12-31T17:24:31Z"
+      "retry_after": "2026-12-31T23:06:44Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -8168,6 +8168,69 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2026-12-31T16:24:40Z"
+    },
+    "77762acc54d6393a264e2cdcfe5e8b45e8c3b2cacabbf35b44dcfdf6143a73e5": {
+      "title_zh": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion - Security Affairs",
+      "summary": [
+        "Anthropic 确认曾检测并阻止了针对其系统的入侵尝试，时间与谷歌 Gemini 数据泄露事件同期。",
+        "Anthropic 表示其源代码、客户及员工数据、AI 模型和权重均未受到影响，没有证据表明数据被窃取。",
+        "Anthropic 首席执行官 Dario Amodei 呼吁整个 AI 行业大幅增加安全投入，甚至不惜放慢模型开发速度。"
+      ],
+      "company": [
+        "Anthropic",
+        "Google",
+        "Reuters"
+      ],
+      "topics": [
+        "网络安全",
+        "人工智能",
+        "数据泄露"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-31T22:06:50Z"
+    },
+    "35fbddc0792d98f84682d0f02ce0f8e38cf00a600063394f297c8e3441c59163": {
+      "title_zh": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "summary": [
+        "亚马逊推出了 Amazon EBS 自适应卷（gp3a 和 io2a），根据实际存储的数据而非整体预留容量进行计费。",
+        "AWS Transform 存储评估工具能够自动分析容量和性能，为迁移的每个卷推荐最具成本效益的 EBS 类型。",
+        "通过使用自适应卷和自动评估，企业可以在保留完整预留卷大小的同时显著降低云存储成本。"
+      ],
+      "company": [
+        "Amazon",
+        "AWS",
+        "NetApp"
+      ],
+      "topics": [
+        "云计算",
+        "存储成本优化",
+        "AWS"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-31T22:06:50Z"
+    },
+    "a398084bcd969ecf4c747e3d537b3a222033ef17dfbe8e4421617e54d3d7405c": {
+      "title_zh": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code - Mashable",
+      "summary": [
+        "在圣诞节期间，未知攻击者利用谷歌员工凭证窃取了 Gemini 4 模型的代码，同时 Anthropic 也成为了攻击目标。",
+        "Anthropic 首席执行官 Dario Amodei 确认公司成功抵御了此次攻击，并指出防御成功在很大程度上取决于运气。",
+        "Amodei 强调，如果知识产权和模型容易被盗，保持技术领先地位将毫无意义，因此行业必须加大对安全的投资。"
+      ],
+      "company": [
+        "Anthropic",
+        "Google",
+        "OpenAI",
+        "Meta",
+        "Mashable",
+        "Reuters"
+      ],
+      "topics": [
+        "网络安全",
+        "人工智能",
+        "数据泄露"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2026-12-31T22:06:50Z"
     }
   },
   "quota": {
@@ -8218,10 +8281,10 @@
     "2026-12-28": 3,
     "2026-12-29": 4,
     "2026-12-30": 3,
-    "2026-12-31": 3
+    "2026-12-31": 4
   },
   "last_run": {
-    "time": "2026-12-31T16:24:40Z",
+    "time": "2026-12-31T22:06:50Z",
     "attempted": 3,
     "succeeded": 3
   }
