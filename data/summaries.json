@@ -2468,19 +2468,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:49Z"
+      "retry_after": "2027-01-01T19:21:00Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:50Z"
+      "retry_after": "2027-01-01T19:21:02Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:50Z"
+      "retry_after": "2027-01-01T19:21:03Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:50Z"
+      "retry_after": "2027-01-01T19:21:03Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:50Z"
+      "retry_after": "2027-01-01T19:21:02Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2805,7 +2805,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T11:19:49Z"
+      "retry_after": "2027-01-01T19:21:00Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -8368,6 +8368,87 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2027-01-01T10:19:55Z"
+    },
+    "18f3a73acf79680e209d59b14fa83e41842b8fdd42cc1619cd2e4d984a846980": {
+      "error": "原文访问失败",
+      "retry_after": "2027-01-01T19:21:05Z"
+    },
+    "9448be64434230861bb034972b2a13a2602f6868e6e47514e2ff364a01a7e40e": {
+      "title_zh": "如果英伟达的困境持续，这三只AI股票可能成为2027年最大的赢家",
+      "summary": [
+        "由于英伟达面临监管审查及软件护城河受到侵蚀，市场份额开始出现动摇。",
+        "Alphabet的TPU业务成熟且增长强劲，预计到2027年产量将与英伟达匹配，成为重要增长驱动力。",
+        "Broadcom作为定制芯片之王，其ASIC技术受到更多超大规模企业的青睐，AI收入预计将大幅飙升。",
+        "AMD凭借适合推理的GPU设计、服务器CPU优势以及与各大巨头的合作，有望在2027年取得优异表现。"
+      ],
+      "company": [
+        "Alphabet",
+        "Broadcom",
+        "Advanced Micro Devices",
+        "Nvidia",
+        "Meta Platforms",
+        "Blackstone",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "半导体芯片",
+        "市场份额",
+        "股票投资"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T18:21:11Z"
+    },
+    "7ac49d3ef75fe22901e66acb5822323ae5bab7d06e44699d378fdaac82a534b5": {
+      "title_zh": "谷歌在AI军备竞赛中崛起为英伟达的主要对手，2026年中期供应了超过25%的AI计算能力",
+      "summary": [
+        "根据Epoch AI的数据，英伟达在2026年第二季度占据62.5%的AI计算市场份额，而谷歌首次突破四分之一，达到25.4%。",
+        "Epoch AI的估算基于H100等效计算能力指标（H100e），衡量的是理论吞吐量而非实际交付性能。",
+        "谷歌在2026年推出了第八代TPU系列，并扩展了相关产品线以支持受监管行业和长文本智能体工作流。",
+        "行业报告预测，随着定制AI加速器出货量的增长，谷歌在2027年的高带宽内存（HBM）消耗量将紧追英伟达。"
+      ],
+      "company": [
+        "Google",
+        "Nvidia",
+        "Amazon",
+        "AMD",
+        "Huawei",
+        "Meta",
+        "OpenAI",
+        "Broadcom"
+      ],
+      "topics": [
+        "人工智能",
+        "计算能力",
+        "市场份额",
+        "TPU与GPU"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T18:21:11Z"
+    },
+    "4a1814faf1db1034e36ea1ebf09b053af39271c0b9228ba0261041e2d5cbee14": {
+      "title_zh": "根据纽约州法律，OpenAI、Anthropic和SpaceX面临72小时内报告AI安全的期限",
+      "summary": [
+        "纽约州的《RAISE法案》于1月1日起生效，对主要AI开发商施加了新的报告义务。",
+        "OpenAI、Anthropic、谷歌、Meta、微软和SpaceX已被注册为大型前沿开发商。",
+        "这些公司必须在发现严重安全事件后的72小时内向DIGIT发出通知。"
+      ],
+      "company": [
+        "OpenAI",
+        "Anthropic",
+        "SpaceX",
+        "Google",
+        "Meta",
+        "Microsoft"
+      ],
+      "topics": [
+        "人工智能法律法规",
+        "AI安全",
+        "合规报告"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T18:21:11Z"
     }
   },
   "quota": {
@@ -8419,10 +8500,10 @@
     "2026-12-29": 4,
     "2026-12-30": 3,
     "2026-12-31": 4,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "last_run": {
-    "time": "2027-01-01T10:19:55Z",
+    "time": "2027-01-01T18:21:11Z",
     "attempted": 3,
     "succeeded": 3
   }
