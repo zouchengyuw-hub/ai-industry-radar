@@ -2468,19 +2468,19 @@
     },
     "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:02Z"
+      "retry_after": "2027-01-01T11:19:49Z"
     },
     "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:04Z"
+      "retry_after": "2027-01-01T11:19:50Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:05Z"
+      "retry_after": "2027-01-01T11:19:50Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:05Z"
+      "retry_after": "2027-01-01T11:19:50Z"
     },
     "c0b0f540e5fdb81a2155b0d35318527cab17b990f14c0cfdb78aa82f26391884": {
       "title_zh": "NVIDIA 公布即将举行的金融界活动安排",
@@ -2641,7 +2641,7 @@
     },
     "be4a31a143512fa5cb77fca8867e27b18019a1319b63d8f21cff5e85d5e0a2cb": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:04Z"
+      "retry_after": "2027-01-01T11:19:50Z"
     },
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c": {
       "title_zh": "困惑度与智能",
@@ -2805,7 +2805,7 @@
     },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "error": "正文无法获取或过短",
-      "retry_after": "2027-01-01T03:44:02Z"
+      "retry_after": "2027-01-01T11:19:49Z"
     },
     "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa": {
       "title_zh": "OpenAI 与思科推出开源运行时 Shirudo",
@@ -8302,6 +8302,72 @@
       ],
       "basis": "原文前12000字符；批量提炼",
       "summarized_at": "2027-01-01T02:44:08Z"
+    },
+    "a08a6973ff525f0345292bad04ce471483bf6afca3b60d3942b6ab4d85573cdb": {
+      "title_zh": "谷歌将取消 Pixel 手机的另一项人工智能功能",
+      "summary": [
+        "谷歌宣布将于2027年1月31日移除 Pixel 10 和 Pixel 11 手机上的 AI 相机教练（Camera Coach）功能。",
+        "谷歌表示取消该功能的原因是使用率有限，公司希望专注于其他用户更依赖的相机体验。",
+        "这是继 Daily Hub 之后，谷歌从 Pixel 10 系列中撤出的第二项 AI 功能。"
+      ],
+      "company": [
+        "Google",
+        "Samsung",
+        "Apple"
+      ],
+      "topics": [
+        "人工智能",
+        "智能手机",
+        "产品更新"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T10:19:55Z"
+    },
+    "84aed311865a329d8f284bc3574b06e8c8a3d956d1387056d71ca005ba41e2fc": {
+      "title_zh": "白宫称 OpenAI、Anthropic、Google、Meta、SpaceX、Nvidia、Amazon 和 Microsoft 已于12月31日达到 AI 安全审计员截止日期",
+      "summary": [
+        "美国国家情报总监（DNI）杰伊·克莱顿透露，超级智能白宫协议的签署公司已按时聘请独立公司、指定内部保证团队并设立独立的董事会级别安全委员会。",
+        "该非约束性协议被作为更严格监管提案的一种自愿替代方案提出。",
+        "国会计划于1月举行听证会，传唤人工智能公司首席执行官出席。"
+      ],
+      "company": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta",
+        "SpaceX",
+        "Nvidia",
+        "Amazon",
+        "Microsoft"
+      ],
+      "topics": [
+        "人工智能安全",
+        "政府监管",
+        "科技政策"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T10:19:55Z"
+    },
+    "b3aa7f58fb455cade99fe447aa40b0db0694df7022d6975be04aa83a0439e2ba": {
+      "title_zh": "Anthropic 切断与 SpaceX 的联系，此前其工程师被抓到使用其 AI 训练 Grok",
+      "summary": [
+        "SpaceX 工程师被发现违反服务条款，长达一年多寻找变通方法使用 Anthropic 的 AI 模型来训练 Grok 聊天机器人。",
+        "Anthropic 在发现违规行为后切断了 SpaceX 的访问权限，并禁止参与训练 Grok 的员工再次访问，同时保留审计 SpaceX 模型使用的权利。",
+        "埃隆·马斯克对该纠纷进行了回应，并随后推动员工主要依赖 Grok 进行内部工作。"
+      ],
+      "company": [
+        "Anthropic",
+        "SpaceX",
+        "Tesla",
+        "OpenAI"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "企业纠纷"
+      ],
+      "basis": "原文前12000字符；批量提炼",
+      "summarized_at": "2027-01-01T10:19:55Z"
     }
   },
   "quota": {
@@ -8353,10 +8419,10 @@
     "2026-12-29": 4,
     "2026-12-30": 3,
     "2026-12-31": 4,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "last_run": {
-    "time": "2027-01-01T02:44:08Z",
+    "time": "2027-01-01T10:19:55Z",
     "attempted": 3,
     "succeeded": 3
   }
